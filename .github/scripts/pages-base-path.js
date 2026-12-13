@@ -17,6 +17,9 @@ const dist = path.join(__dirname, '..', '..', 'dist');
 let files = 0;
 
 function rewriteHtml(s) {
+  // The github.io copy is a preview: keep it out of search results so it never
+  // competes with the real site (its canonical URLs already point to apricuslabs.io).
+  s = s.replace(/<meta name="robots" content="index, follow[^"]*">/g, '<meta name="robots" content="noindex, follow">');
   // href="/x", src="/x", action="/x", poster="/x" (but not protocol-relative //x)
   s = s.replace(/(\s(?:href|src|action|poster)=["'])\/(?!\/)/g, `$1${base}/`);
   // srcset="/a.png 1x, /b.png 2x"

@@ -18,7 +18,7 @@ const EXCLUDE_HTML = new Set([
 const DIRS = ['css', 'js', 'assets', 'certificates', 'downloads', 'industries', 'resources', 'use-cases', 'case-studies', '.well-known'];
 
 // Root-level non-HTML files to publish.
-const FILES = ['robots.txt', 'llms.txt', 'favicon.ico'];
+const FILES = ['robots.txt', 'llms.txt', 'favicon.ico', 'site.webmanifest'];
 
 if (fs.existsSync(dist)) fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
@@ -41,6 +41,46 @@ for (const item of [...DIRS, ...FILES]) {
   }
 }
 
+// ---- Drop unreferenced files from dist/assets ----
+// High-resolution masters (seals, raw logos, unused photos) stay in the repo for
+// design work, but only files that a published page, stylesheet, script or
+// manifest actually points to are shipped. This keeps the live site light.
+(function pruneAssets() {
+  const textExt = /\.(html|css|js|json|webmanifest|txt|xml)$/i;
+  let corpus = '';
+  (function read(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) { if (e.name !== 'assets') read(full); continue; }
+      if (textExt.test(e.name)) corpus += fs.readFileSync(full, 'utf8');
+    }
+  })(dist);
+  corpus += fs.readFileSync(path.join(root, 'vercel.json'), 'utf8');
+  let removed = 0, bytes = 0;
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) { walk(full); if (!fs.readdirSync(full).length) fs.rmdirSync(full); continue; }
+      const url = '/' + path.relative(dist, full).split(path.sep).join('/');
+      if (!corpus.includes(url) && !corpus.includes(encodeURI(url))) { bytes += fs.statSync(full).size; fs.rmSync(full); removed++; }
+    }
+  })(path.join(dist, 'assets'));
+  console.log(`Skipped ${removed} unreferenced asset files (${(bytes / 1048576).toFixed(1)} MB).`);
+})();
+
+// ---- Light CSS minification (comments and indentation only; rules untouched) ----
+(function minifyCss(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, e.name);
+    if (e.isDirectory()) { minifyCss(full); continue; }
+    if (!e.name.endsWith('.css')) continue;
+    const css = fs.readFileSync(full, 'utf8')
+      .replace(/\/\*[\s\S]*?\*\//g, '')
+      .split('\n').map((l) => l.trim()).filter(Boolean).join('\n');
+    fs.writeFileSync(full, css + '\n');
+  }
+})(path.join(dist, 'css'));
+
 // ---- sitemap.xml (generated from the published pages) ----
 const SITE = 'https://apricuslabs.io';
 const NO_INDEX = new Set(['404.html', 'thank-you.html']);
@@ -59,9 +99,18 @@ const pages = [];
 })(dist);
 const priority = (p) => (p === '' ? '1.0' : ['ems', 'ndr', 'sd-wan'].includes(p) ? '0.9' : p.startsWith('resources/') || p.startsWith('industries/') || p.startsWith('use-cases/') || p.startsWith('case-studies/') ? '0.7' : ['privacy', 'terms'].includes(p) ? '0.3' : '0.8');
 const today = new Date().toISOString().slice(0, 10);
+// lastmod = the date the page's source file last changed in git (falls back to today).
+const { execFileSync } = require('child_process');
+const lastmod = (p) => {
+  const src = (p === '' ? 'index' : p) + '.html';
+  try {
+    const d = execFileSync('git', ['log', '-1', '--format=%cs', '--', src], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : today;
+  } catch (e) { return today; }
+};
 pages.sort((a, b) => (a === '' ? -1 : b === '' ? 1 : a.localeCompare(b)));
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  pages.map((p) => `  <url><loc>${SITE}/${p}</loc><lastmod>${today}</lastmod><priority>${priority(p)}</priority></url>`).join('\n') +
+  pages.map((p) => `  <url><loc>${SITE}/${p}</loc><lastmod>${lastmod(p)}</lastmod><priority>${priority(p)}</priority></url>`).join('\n') +
   '\n</urlset>\n';
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), xml);
 
