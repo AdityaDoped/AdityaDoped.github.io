@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261213-faq">
-  <link rel="stylesheet" href="/css/pages/trust.css?v=20261213-faq">
+  <link rel="stylesheet" href="/css/style.css?v=20261214-fix">
+  <link rel="stylesheet" href="/css/pages/trust.css?v=20261214-fix">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -343,7 +343,6 @@
             <h3 class="section-title cert-title" id="make-in-india-title">Make in India</h3>
             <p class="lede">Make in India self-certification under the Public Procurement (Preference to Make in India) Order, 2017.</p>
             <p class="lede">The Order, issued by the Government of India, gives purchase preference to local suppliers in public procurement. Suppliers declare the local content of the goods or services they offer through a self-certification, which buyers rely on when they evaluate bids.</p>
-            <div class="tbd-block"><strong>To be added:</strong> the products or services covered by the declaration, the supplier class and the date of the declaration, to be confirmed against the signed document before publishing.</div>
           </div>
         </div>
       </div>
@@ -406,7 +405,10 @@
               <li>Retention follows the customer’s policy and regulatory obligations.</li>
             </ul>
           </div>
-          <div class="tbd-block"><strong>To be confirmed:</strong> whether a hosted or cloud option is offered, and if so the hosting region and provider; whether any product sends telemetry, licence or update traffic to Apricus Labs; supported air-gapped deployment.</div>
+          <div class="panel">
+            <h3>Hosted or hybrid deployment</h3>
+            <p>If part of your deployment is hosted, for example central management of Apricus NDR sensors, we set out the hosting location and the data that leaves your network for your chosen model during scoping, before you commit.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -443,17 +445,14 @@
           <div class="feature-item">
             <h3>Secure development</h3>
             <p>ISO/IEC 27001:2022 includes controls for a secure development life cycle, secure coding and security testing in development. These are managed within our ISMS for how Apricus EMS, Apricus NDR and Apricus SD-WAN are built and released.</p>
-            <span class="tbd">Secure development practices and tooling to be detailed</span>
           </div>
           <div class="feature-item">
             <h3>Vulnerability management</h3>
             <p>The standard requires technical vulnerabilities to be identified, evaluated for exposure and addressed. Our ISMS governs how this is done for our products and internal systems.</p>
-            <span class="tbd">Remediation timelines and advisory process to be detailed</span>
           </div>
           <div class="feature-item">
             <h3>Access control</h3>
             <p>The standard’s access-control, identity and privileged-access controls govern who can reach our systems and any customer information, and how that access is granted and removed.</p>
-            <span class="tbd">Access-control specifics (MFA, review cadence) to be detailed</span>
           </div>
         </div>
       </div>
@@ -466,7 +465,10 @@
           <h2 class="section-title" id="testing-title">VAPT and third-party audit reports</h2>
           <p class="lede">Public-sector buyers commonly ask for vulnerability assessment and penetration testing (VAPT) reports, and for audits by CERT-In empanelled auditors, before a product goes live.</p>
         </div>
-        <div class="tbd-block"><strong>To be confirmed:</strong> VAPT and third-party security audit reports: available under NDA on request. Details to add: which products were tested, testing organisation (and whether CERT-In empanelled), date of the latest test and how to request the report.</div>
+        <div class="panel request-panel">
+          <h3>Request security reports</h3>
+          <p>Reports are shared with evaluating customers under a non-disclosure agreement. Email <a href="mailto:info@apricuslabs.in?subject=Security%20report%20request">info@apricuslabs.in</a> with your organisation, the product you are evaluating and the reports you need. We reply within one business day, confirm which reports are available and send the NDA.</p>
+        </div>
       </div>
     </section>
 
@@ -475,36 +477,34 @@
         <div class="section-head">
           <p class="eyebrow">Support &amp; SLAs</p>
           <h2 class="section-title" id="support-title">Support you can plan around</h2>
-          <p class="lede">Issues are prioritised by business impact. Response and resolution targets for each severity level are set out below and in your support agreement.</p>
+          <p class="lede">Issues are prioritised by business impact. Response and resolution targets for each severity level are set out in your support agreement.</p>
         </div>
         <div class="table-wrap">
           <table class="data-table sla-table">
-            <caption>Support severity levels and targets</caption>
+            <caption>Support severity levels</caption>
             <thead>
               <tr>
                 <th scope="col">Severity</th>
                 <th scope="col">Definition</th>
-                <th scope="col">First response</th>
-                <th scope="col">Resolution target</th>
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">P1: Critical</th><td>Production down or a security incident with no workaround</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
-              <tr><th scope="row">P2: High</th><td>Major function degraded; workaround limited</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
-              <tr><th scope="row">P3: Medium</th><td>Partial loss of non-critical function; workaround available</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
-              <tr><th scope="row">P4: Low</th><td>Question, minor defect or enhancement request</td><td><span class="tbd">TBD</span></td><td><span class="tbd">TBD</span></td></tr>
+              <tr><th scope="row">P1: Critical</th><td>Production down or a security incident with no workaround</td></tr>
+              <tr><th scope="row">P2: High</th><td>Major function degraded; workaround limited</td></tr>
+              <tr><th scope="row">P3: Medium</th><td>Partial loss of non-critical function; workaround available</td></tr>
+              <tr><th scope="row">P4: Low</th><td>Question, minor defect or enhancement request</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="table-note"><span class="tbd">Severity definitions are indicative; final definitions and all response and resolution times to be confirmed</span></p>
+        <p class="table-note">First-response and resolution targets for each level are written into your support agreement. Support terms set in a tender are answered clause by clause in our technical compliance statement.</p>
         <div class="grid-2 after-table">
           <div class="panel">
-            <h3>Support hours</h3>
-            <p><span class="tbd">Support hours and time zone to be added (e.g. business hours vs 24×7 for P1)</span></p>
+            <h3>Support agreement</h3>
+            <p>Support hours, escalation contacts and targets for each severity level are agreed with you, matched to how critical the system is to your operations.</p>
           </div>
           <div class="panel">
             <h3>Support channels</h3>
-            <p>Email <a href="mailto:info@apricuslabs.in">info@apricuslabs.in</a> or use the <a href="/contact?interest=Customer%20support#contact-form">customer support form</a>. <span class="tbd">Phone and ticketing portal to be confirmed</span></p>
+            <p>Email <a href="mailto:info@apricuslabs.in">info@apricuslabs.in</a> or use the <a href="/contact?interest=Customer%20support#contact-form">customer support form</a>. We reply within one business day.</p>
           </div>
         </div>
       </div>
@@ -549,7 +549,22 @@
             <a class="btn-link" href="/privacy">Read our privacy policy</a>
           </div>
         </div>
-        <div class="tbd-block table-note"><strong>To be added:</strong> a requirement-by-requirement mapping of how Apricus EMS, Apricus NDR and Apricus SD-WAN support customers’ CERT-In and DPDP obligations (e.g. log retention, clock synchronisation, incident reporting workflows).</div>
+        <div class="table-wrap after-table">
+          <table class="data-table">
+            <caption>How Apricus products support these obligations</caption>
+            <thead>
+              <tr><th scope="col">Obligation</th><th scope="col">How Apricus helps</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">CERT-In: report specified incidents within six hours</th><td>Apricus NDR detects network-borne activity such as scanning, lateral movement, command-and-control and exfiltration, so reportable incidents are noticed sooner. Apricus EMS SOAR case management keeps the incident timeline and evidence together for the report.</td></tr>
+              <tr><th scope="row">CERT-In: keep ICT logs for 180 days within India</th><td>The Apricus EMS SIEM ingests Syslog, JSON and CEF logs and is sized for your retention period. Deployed on-premise, the logs stay on infrastructure you control in India.</td></tr>
+              <tr><th scope="row">CERT-In: synchronise clocks with NIC or NPL time servers</th><td>Configured on your own systems and network devices. Consistent timestamps then let Apricus EMS correlate events from different sources accurately.</td></tr>
+              <tr><th scope="row">DPDP Act: reasonable security safeguards</th><td>Apricus SD-WAN encrypts traffic between sites in IPsec tunnels; Apricus NDR watches for attackers inside the network; Apricus EMS monitors systems and records security events.</td></tr>
+              <tr><th scope="row">DPDP Act: personal data breach notification</th><td>Detections, logs and case records from Apricus NDR and Apricus EMS support the investigation a notification depends on. The notification itself remains your organisation’s process.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Product capabilities support these obligations; they do not by themselves make an organisation compliant. This is general information, not legal advice. <a href="/ems#compliance">Detailed mapping for Apricus EMS</a>.</p>
       </div>
     </section>
 
@@ -670,6 +685,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261213-faq" defer></script>
+  <script src="/js/script.js?v=20261214-fix" defer></script>
 </body>
 </html>

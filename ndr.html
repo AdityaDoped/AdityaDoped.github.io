@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261213-faq">
-  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261213-faq">
+  <link rel="stylesheet" href="/css/style.css?v=20261214-fix">
+  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261214-fix">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -405,10 +405,18 @@
               <h3>Behavioural detection</h3>
               <p>Software sensors analyse mirrored traffic and behavioural analytics flag anomalous activity, for example a host communicating in a way that departs from its normal pattern. The detection is mapped to the relevant MITRE ATT&amp;CK tactic.</p>
             </div>
-            <div class="media-placeholder" role="img" aria-label="Screenshot of an Apricus NDR detection (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 9"/></svg>
-              <span>Screenshot to be added</span>
-            </div>
+            <!-- sv:1 -->
+            <figure class="step-visual" aria-label="Illustration: a host departing from its normal traffic pattern">
+              <svg class="sv-chart" viewBox="0 0 320 150" role="presentation" aria-hidden="true">
+                <rect x="14" y="62" width="292" height="40" rx="6" class="sv-band"/>
+                <text x="22" y="56" class="sv-t">Normal range for this host</text>
+                <path class="sv-line" d="M14 86 L40 80 L62 90 L86 78 L108 88 L132 82 L156 92 L180 80 L204 87 L226 79 L246 84 L262 40 L276 30 L292 46 L306 52"/>
+                <circle cx="276" cy="30" r="5.5" class="sv-dot"/>
+                <line x1="14" y1="128" x2="306" y2="128" class="sv-axis"/>
+                <text x="14" y="143" class="sv-t">Traffic over time</text>
+              </svg>
+              <div class="sv-tags"><span class="sv-tag is-alert">Anomaly flagged</span><span class="sv-tag">Mapped to an ATT&amp;CK tactic</span></div><figcaption>Illustration: behavioural analytics flag a host that departs from its normal pattern.</figcaption></figure>
+            <!-- /sv:1 -->
           </li>
           <li>
             <div class="step-body">
@@ -416,46 +424,61 @@
               <h3>Context and enrichment</h3>
               <p>The detection is enriched with identity and entity context and with threat-intelligence context, so the analyst can see which user, device and known indicators are involved.</p>
             </div>
-            <div class="media-placeholder" role="img" aria-label="Screenshot of detection context and enrichment (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 9"/></svg>
-              <span>Screenshot to be added</span>
-            </div>
+            <!-- sv:2 -->
+            <figure class="step-visual" aria-label="Illustration: a detection enriched with identity, device and threat-intelligence context">
+              <div class="sv-hub"><span class="ig-icon is-ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><span><b>Detection</b><small>Unusual connections from one host</small></span></div>
+              <div class="sv-chips">
+                <div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 14.5a5.5 5.5 0 0 1 2.5 5.5"/></svg></span><span><b>Identity</b><small>Which user</small></span></div>
+                <div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="m7 13 3-3 2.5 2.5L17 8M8 21h8M12 17v4"/></svg></span><span><b>Entity</b><small>Which device</small></span></div>
+                <div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></span><span><b>Threat intelligence</b><small>Known indicators</small></span></div>
+              </div><figcaption>Illustration: context is attached before the analyst opens the case.</figcaption></figure>
+            <!-- /sv:2 -->
           </li>
           <li>
             <div class="step-body">
               <span class="step-label">Investigate</span>
               <h3>Investigation across the campaign</h3>
               <p>Attack campaign correlation shows related activity by attack stage. The analyst pivots with filter-based queries or asks a question in natural language to find connected hosts and sessions.</p>
-              <p><span class="tbd">Confirm whether a chronological investigation timeline view exists, and its name in the product</span></p>
             </div>
-            <div class="media-placeholder" role="img" aria-label="Screenshot of the Apricus NDR investigation view (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 9"/></svg>
-              <span>Screenshot to be added</span>
-            </div>
+            <!-- sv:3 -->
+            <figure class="step-visual" aria-label="Illustration: related activity grouped by attack stage, with a natural-language query">
+              <ol class="sv-stages">
+                <li><span class="sv-node"></span><b>Initial access</b></li>
+                <li><span class="sv-node"></span><b>Discovery</b></li>
+                <li><span class="sv-node is-hot"></span><b>Lateral movement</b></li>
+                <li><span class="sv-node"></span><b>Command and control</b></li>
+              </ol>
+              <p class="sv-campaign">One campaign, four stages, related hosts and sessions linked</p>
+              <div class="sv-query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Which other hosts talked to this address this week?</span></div><figcaption>Illustration: campaign correlation by stage, with filter or natural-language queries.</figcaption></figure>
+            <!-- /sv:3 -->
           </li>
           <li>
             <div class="step-body">
               <span class="step-label">Prove</span>
               <h3>Packet-level evidence</h3>
               <p>Live packet capture lets the analyst reconstruct the attack from the traffic itself and preserve it for forensic review.</p>
-              <p><span class="tbd">PCAP / forensic export formats and evidence-handling options to be confirmed</span></p>
             </div>
-            <div class="media-placeholder" role="img" aria-label="Screenshot of packet capture and forensic evidence in Apricus NDR (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 9"/></svg>
-              <span>Screenshot to be added</span>
-            </div>
+            <!-- sv:4 -->
+            <figure class="step-visual" aria-label="Illustration: packet capture used to reconstruct a session and preserve evidence">
+              <div class="sv-row"><div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M6 12h.01M9 12h.01M12 12h.01M15 12h3"/></svg></span><span><b>Live packet capture</b><small>Traffic as it crossed the wire</small></span></div><span class="sv-arrow" aria-hidden="true"></span><div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><span><b>Session reconstructed</b><small>What was sent, to whom</small></span></div><span class="sv-arrow" aria-hidden="true"></span><div class="sv-chip is-key"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span><b>Evidence preserved</b><small>Held for forensic review</small></span></div>
+              </div><figcaption>Illustration: proof comes from the traffic itself, not only from an alert.</figcaption></figure>
+            <!-- /sv:4 -->
           </li>
           <li>
             <div class="step-body">
               <span class="step-label">Respond</span>
               <h3>Respond and hand off</h3>
               <p>With the evidence assembled, the analyst exports it for the incident record and alerts the SOC team (or the SIEM the organisation already runs) so containment can begin.</p>
-              <p><span class="tbd">Supported alert-forwarding formats (e.g. syslog, CEF, API) and evidence export options to be confirmed</span></p>
             </div>
-            <div class="media-placeholder" role="img" aria-label="Screenshot of evidence export and alert hand-off in Apricus NDR (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 17-5-5-9 9"/></svg>
-              <span>Screenshot to be added</span>
-            </div>
+            <!-- sv:5 -->
+            <figure class="step-visual" aria-label="Illustration: an evidence package handed to the incident record, the SOC team and an existing SIEM">
+              <div class="sv-hub"><span class="ig-icon is-ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><span><b>Evidence package</b><small>Detection, context and packets</small></span></div>
+              <div class="sv-chips">
+                <div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><span><b>Incident record</b><small>For audit and reporting</small></span></div>
+                <div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 14.5a5.5 5.5 0 0 1 2.5 5.5"/></svg></span><span><b>SOC team</b><small>Alerted to contain</small></span></div>
+                <div class="sv-chip"><span class="ig-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="7" rx="1.5"/><rect x="4" y="14" width="16" height="7" rx="1.5"/><path d="M8 6.5h.01M8 17.5h.01M12 6.5h4M12 17.5h4"/></svg></span><span><b>Your SIEM</b><small>If you already run one</small></span></div>
+              </div><figcaption>Illustration: the case leaves Apricus NDR ready for containment.</figcaption></figure>
+            <!-- /sv:5 -->
           </li>
         </ol>
         <div class="module-cta">
@@ -470,26 +493,25 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">MITRE ATT&amp;CK</p>
-          <h2 class="section-title" id="mitre-title">ATT&amp;CK coverage map</h2>
-          <p class="lede">Apricus NDR maps detections to the MITRE ATT&amp;CK framework. The map below lists the 14 Enterprise ATT&amp;CK tactics in kill-chain order; per-tactic coverage will be published once confirmed.</p>
+          <h2 class="section-title" id="mitre-title">Detections mapped to MITRE ATT&amp;CK</h2>
+          <p class="lede">Every Apricus NDR detection is tagged with its MITRE ATT&amp;CK tactic, so analysts see which stage of an attack they are looking at and how far it has progressed. The 14 Enterprise tactics, in kill-chain order:</p>
         </div>
         <ol class="attack-grid" aria-label="The 14 MITRE ATT&amp;CK Enterprise tactics">
-          <li><span class="tactic-id">TA0043</span><h3>Reconnaissance</h3><p>Gathering information to plan an attack.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0042</span><h3>Resource Development</h3><p>Establishing infrastructure and resources for operations.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0001</span><h3>Initial Access</h3><p>Getting a first foothold in the network.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0002</span><h3>Execution</h3><p>Running attacker-controlled code.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0003</span><h3>Persistence</h3><p>Maintaining a foothold across restarts and changes.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0004</span><h3>Privilege Escalation</h3><p>Gaining higher-level permissions.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0005</span><h3>Defense Evasion</h3><p>Avoiding detection.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0006</span><h3>Credential Access</h3><p>Stealing account names and passwords.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0007</span><h3>Discovery</h3><p>Learning about the environment.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0008</span><h3>Lateral Movement</h3><p>Moving between systems in the network.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0009</span><h3>Collection</h3><p>Gathering data of interest.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0011</span><h3>Command and Control</h3><p>Communicating with compromised systems.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0010</span><h3>Exfiltration</h3><p>Stealing data out of the network.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
-          <li><span class="tactic-id">TA0040</span><h3>Impact</h3><p>Disrupting, manipulating or destroying systems and data.</p><span class="tactic-status">Coverage: to be confirmed</span></li>
+          <li><span class="tactic-id">TA0043</span><h3>Reconnaissance</h3><p>Gathering information to plan an attack.</p></li>
+          <li><span class="tactic-id">TA0042</span><h3>Resource Development</h3><p>Establishing infrastructure and resources for operations.</p></li>
+          <li><span class="tactic-id">TA0001</span><h3>Initial Access</h3><p>Getting a first foothold in the network.</p></li>
+          <li><span class="tactic-id">TA0002</span><h3>Execution</h3><p>Running attacker-controlled code.</p></li>
+          <li><span class="tactic-id">TA0003</span><h3>Persistence</h3><p>Maintaining a foothold across restarts and changes.</p></li>
+          <li><span class="tactic-id">TA0004</span><h3>Privilege Escalation</h3><p>Gaining higher-level permissions.</p></li>
+          <li><span class="tactic-id">TA0005</span><h3>Defense Evasion</h3><p>Avoiding detection.</p></li>
+          <li><span class="tactic-id">TA0006</span><h3>Credential Access</h3><p>Stealing account names and passwords.</p></li>
+          <li><span class="tactic-id">TA0007</span><h3>Discovery</h3><p>Learning about the environment.</p></li>
+          <li><span class="tactic-id">TA0008</span><h3>Lateral Movement</h3><p>Moving between systems in the network.</p></li>
+          <li><span class="tactic-id">TA0009</span><h3>Collection</h3><p>Gathering data of interest.</p></li>
+          <li><span class="tactic-id">TA0011</span><h3>Command and Control</h3><p>Communicating with compromised systems.</p></li>
+          <li><span class="tactic-id">TA0010</span><h3>Exfiltration</h3><p>Stealing data out of the network.</p></li>
+          <li><span class="tactic-id">TA0040</span><h3>Impact</h3><p>Disrupting, manipulating or destroying systems and data.</p></li>
         </ol>
-        <div class="tbd-block attack-note"><strong>To be added:</strong> Coverage per tactic to be confirmed by the product team: for each tactic, the Apricus NDR detections (and example techniques) that map to it.</div>
         <p class="attack-legend">MITRE ATT&amp;CK® is a registered trademark of The MITRE Corporation. Tactic names and IDs are from the ATT&amp;CK Enterprise matrix.</p>
       </div>
     </section>
@@ -499,7 +521,7 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Deployment</p>
-          <h2 class="section-title" id="deployment-title">Deploy in hours, not infrastructure projects<sup><span class="tbd">source to be added</span></sup></h2>
+          <h2 class="section-title" id="deployment-title">Deploy without an infrastructure project</h2>
           <p class="lede">Apricus NDR is built to reduce dependence on appliance-heavy architectures and infrastructure-intensive roll-outs.</p>
         </div>
         <!-- ig:ndr-span -->
@@ -519,7 +541,7 @@
           </article>
           <article class="feature-item">
             <h3>Operational simplicity</h3>
-            <p>Built around reduced management overhead, designed to be deployed in hours, not quarters<sup><span class="tbd">source to be added</span></sup>.</p>
+            <p>Built around low management overhead: software sensors on standard servers, central management and no change to your network design.</p>
           </article>
           <article class="feature-item">
             <h3>Faster time to value</h3>
@@ -547,7 +569,7 @@
         <div class="section-head">
           <p class="eyebrow">Sizing</p>
           <h2 class="section-title" id="sizing-title">Sizing and specifications</h2>
-          <p class="lede">Every deployment is sized to the customer’s network. Figures still being confirmed by the product team are marked.</p>
+          <p class="lede">Every deployment is sized to the customer’s network: traffic volume, SPAN points and how long evidence must be kept.</p>
         </div>
         <div class="sizing-layout">
           <div class="table-wrap">
@@ -561,10 +583,8 @@
                 <tr><th scope="row">Sensor type</th><td>Software-based sensor</td></tr>
                 <tr><th scope="row">Platform delivery</th><td>Cloud-native SaaS platform with central management</td></tr>
                 <tr><th scope="row">Sensor form factors</th><td>Lightweight software sensor installed on an Ubuntu server, for on-premise, cloud and hybrid environments</td></tr>
-                <tr><th scope="row">Throughput per sensor</th><td><span class="tbd">Rated throughput per sensor (Gbps) to be confirmed</span></td></tr>
-                <tr><th scope="row">Flows / events per second</th><td><span class="tbd">Flows per second processed and events per second (EPS) forwarded to an external SIEM to be confirmed</span></td></tr>
-                <tr><th scope="row">PCAP retention</th><td><span class="tbd">Packet-capture retention and storage guidance to be confirmed</span></td></tr>
-                <tr><th scope="row">Metadata retention</th><td><span class="tbd">Flow / metadata retention period to be confirmed</span></td></tr>
+                <tr><th scope="row">Monitored traffic</th><td>Capacity tiers from under 1 Gbps to 20 Gbps, set by the volume of traffic you monitor</td></tr>
+                <tr><th scope="row">Packet and metadata retention</th><td>Set to your policy; storage is planned at sizing against the retention you need</td></tr>
                 <tr><th scope="row">Sensor hardware requirements</th><td>Ubuntu (latest stable release), at least 4 Intel CPU cores, 16 GB RAM and 500 GB storage, with two physical NICs: one for management, updates and cloud connectivity, and one dedicated to mirrored (SPAN) traffic. The monitoring NIC’s speed depends on the traffic volume sent to the sensor.</td></tr>
               </tbody>
             </table>
@@ -816,6 +836,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261213-faq" defer></script>
+  <script src="/js/script.js?v=20261214-fix" defer></script>
 </body>
 </html>

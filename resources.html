@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261213-faq">
-  <link rel="stylesheet" href="/css/pages/resources.css?v=20261213-faq">
+  <link rel="stylesheet" href="/css/style.css?v=20261214-fix">
+  <link rel="stylesheet" href="/css/pages/resources.css?v=20261214-fix">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -282,7 +282,6 @@
               <li>Application performance and network management</li>
               <li>IT asset management</li>
             </ul>
-            <p class="resource-status"><span class="tbd">PDF datasheets being prepared</span></p>
             <div class="resource-actions">
               <a class="btn btn-primary btn-sm" href="/contact?interest=Datasheet#contact-form">Request the datasheet<span class="visually-hidden">: Apricus EMS</span></a>
               <a class="btn btn-secondary btn-sm" href="/ems">Product page<span class="visually-hidden">: Apricus EMS</span></a>
@@ -314,7 +313,6 @@
               <li>Centralised management</li>
               <li>Encrypted transport and automatic failover</li>
             </ul>
-            <p class="resource-status"><span class="tbd">PDF datasheets being prepared</span></p>
             <div class="resource-actions">
               <a class="btn btn-primary btn-sm" href="/contact?interest=Datasheet#contact-form">Request the datasheet<span class="visually-hidden">: Apricus SD-WAN</span></a>
               <a class="btn btn-secondary btn-sm" href="/sd-wan">Product page<span class="visually-hidden">: Apricus SD-WAN</span></a>
@@ -344,41 +342,34 @@
             <li>ISO/IEC 27001:2022, ISO 9001:2015 and Make in India</li>
             <li>Sectors served and deployment approach</li>
           </ul>
-          <p class="resource-status"><span class="tbd">Capability deck PDF being prepared</span></p>
-          <p class="small muted">Request it through our contact form and we will send it when it is ready.</p>
+          <p class="small muted">Request it and our team will email it to you.</p>
         </div>
       </div>
     </section>
 
-    <section class="section section-white" id="videos" aria-labelledby="videos-title">
+    <section class="section section-white" id="walkthroughs" aria-labelledby="walkthroughs-title">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Product videos</p>
-          <h2 class="section-title" id="videos-title">See each product in three minutes</h2>
-          <p class="lede">Short walkthroughs of each product's core workflows. For a session tailored to your environment, request a live demo.</p>
+          <p class="eyebrow">Live walkthroughs</p>
+          <h2 class="section-title" id="walkthroughs-title">See each product on your own scenarios</h2>
+          <p class="lede">Our engineers walk your team through the product on the problems you care about, and answer architecture and sizing questions in the same session.</p>
         </div>
         <div class="grid-3">
-          <figure class="video-card">
-            <div class="media-placeholder" role="img" aria-label="Apricus EMS 3-minute product video (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg>
-              <span>3-minute product video to be added</span>
-            </div>
-            <figcaption><strong>Apricus EMS in 3 minutes</strong><span>IT monitoring, event correlation and SIEM/SOAR in one console.</span></figcaption>
-          </figure>
-          <figure class="video-card">
-            <div class="media-placeholder" role="img" aria-label="Apricus NDR 3-minute product video (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg>
-              <span>3-minute product video to be added</span>
-            </div>
-            <figcaption><strong>Apricus NDR in 3 minutes</strong><span>From a network detection to investigation and live packet capture.</span></figcaption>
-          </figure>
-          <figure class="video-card">
-            <div class="media-placeholder" role="img" aria-label="Apricus SD-WAN 3-minute product video (to be added)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg>
-              <span>3-minute product video to be added</span>
-            </div>
-            <figcaption><strong>Apricus SD-WAN in 3 minutes</strong><span>Application-aware routing and centralised management across sites.</span></figcaption>
-          </figure>
+          <article class="panel walk-card">
+            <h3>Apricus EMS</h3>
+            <p>IT monitoring, AI event correlation, SIEM and SOAR, and the service desk, shown on an estate like yours.</p>
+            <a class="btn btn-primary btn-sm" href="/contact?interest=Apricus%20EMS%20demo#contact-form" data-demo data-product="Apricus EMS" data-track="click_demo">Book an EMS walkthrough</a>
+          </article>
+          <article class="panel walk-card">
+            <h3>Apricus NDR</h3>
+            <p>From a network detection to the investigation, packet-level evidence and hand-off to your SOC.</p>
+            <a class="btn btn-primary btn-sm" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-demo data-product="Apricus NDR" data-track="click_demo">Book an NDR walkthrough</a>
+          </article>
+          <article class="panel walk-card">
+            <h3>Apricus SD-WAN</h3>
+            <p>Application-aware routing, automatic failover and central orchestration across your sites.</p>
+            <a class="btn btn-primary btn-sm" href="/contact?interest=Apricus%20SD-WAN%20demo#contact-form" data-demo data-product="Apricus SD-WAN" data-track="click_demo">Book an SD-WAN walkthrough</a>
+          </article>
         </div>
       </div>
     </section>
@@ -494,6 +485,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261213-faq" defer></script>
+  <script src="/js/script.js?v=20261214-fix" defer></script>
 </body>
 </html>

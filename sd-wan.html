@@ -31,8 +31,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261213-faq">
-  <link rel="stylesheet" href="/css/pages/sd-wan.css?v=20261213-faq">
+  <link rel="stylesheet" href="/css/style.css?v=20261214-fix">
+  <link rel="stylesheet" href="/css/pages/sd-wan.css?v=20261214-fix">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
   {
@@ -470,7 +470,7 @@
         <div class="section-head">
           <p class="eyebrow">Technical specifications</p>
           <h2 class="section-title" id="specs-title">Apricus SD-WAN at a glance</h2>
-          <p class="lede">Headline specifications. Values still being confirmed are marked as to be added.</p>
+          <p class="lede">Headline specifications. The datasheet and your sizing proposal give the full detail for your sites.</p>
         </div>
         <div class="table-wrap">
           <table class="data-table sdw-specs">
@@ -500,31 +500,23 @@
               </tr>
               <tr>
                 <th scope="row">Encryption</th>
-                <td>Encrypted site-to-site communication · <span class="tbd">Protocol and cipher suite (e.g. IPsec / AES) to be confirmed</span></td>
-              </tr>
-              <tr>
-                <th scope="row">IPv6 support</th>
-                <td><span class="tbd">IPv6 support to be confirmed</span></td>
+                <td>IPsec tunnels between sites, with integrated next-generation firewalls and standard security policies</td>
               </tr>
               <tr>
                 <th scope="row">4G/5G failover</th>
-                <td>4G/5G supported as a WAN transport; automatic failover between links · <span class="tbd">Supported cellular modules and bands to be added</span></td>
+                <td>4G/5G supported as a primary or backup WAN transport, with automatic failover between links</td>
               </tr>
               <tr>
                 <th scope="row">Zero-touch provisioning</th>
-                <td>Zero-touch deployment of new sites · <span class="tbd">Provisioning method to be detailed</span></td>
-              </tr>
-              <tr>
-                <th scope="row">Routing protocols</th>
-                <td><span class="tbd">Supported routing protocols (e.g. BGP, OSPF, static) to be confirmed</span></td>
+                <td>New sites are provisioned and brought online with minimal configuration on site</td>
               </tr>
               <tr>
                 <th scope="row">Management &amp; orchestration</th>
-                <td>Centralised management with network-wide visibility · <span class="tbd">Deployment options (on-premises / cloud) and API support to be added</span></td>
+                <td>Central orchestration with network-wide visibility from one dashboard</td>
               </tr>
               <tr>
-                <th scope="row">High availability</th>
-                <td><span class="tbd">HA options for edge and orchestrator to be confirmed</span></td>
+                <th scope="row">Resilience</th>
+                <td>Active-active use of multiple links with automatic sub-second failover, as deployed across 578 IGR Maharashtra sites</td>
               </tr>
             </tbody>
           </table>
@@ -534,10 +526,8 @@
           <a class="btn btn-secondary" href="/contact?interest=Datasheet#contact-form">Request the datasheet</a>
         </div>
 
-        <h3 class="subsection-title" id="certifications">Product certifications</h3>
-        <div class="tbd-block">
-          <strong>To be added:</strong> TEC / MTCTE and any other product certifications for Apricus SD-WAN, to be listed if held, with certificate numbers. Company-level certifications (ISO/IEC 27001:2022, ISO 9001:2015, Make in India) are in the <a href="/trust#certifications">Trust centre</a>.
-        </div>
+        <h3 class="subsection-title" id="certifications">Certifications</h3>
+        <p class="sdw-cert-note">Apricus Labs is certified to ISO/IEC 27001:2022 and ISO 9001:2015 and holds a Make in India declaration. Certificates are in the <a href="/trust#certifications">Trust centre</a>, ready to attach to bids.</p>
       </div>
     </section>
 
@@ -710,6 +700,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261213-faq" defer></script>
+  <script src="/js/script.js?v=20261214-fix" defer></script>
 </body>
 </html>

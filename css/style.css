@@ -3500,3 +3500,74 @@ main > section.section-light:nth-of-type(even) {
   .ai-chart-note { font-size: 17px; }
   .ai-chart-key { font-size: 16px; }
 }
+
+/* ---------- Schematic illustrations (.sv-*): used where product screens are not published ---------- */
+.step-visual, .sv-panel {
+  width: 100%; max-width: 520px; margin: 0; padding: 1.1rem 1.1rem 0.9rem; border-radius: 14px;
+  background: linear-gradient(160deg, #FFFFFF 0%, var(--mist) 100%); border: 1px solid var(--border);
+  display: grid; gap: 0.8rem;
+}
+.step-visual figcaption { font-size: 0.78rem; color: var(--muted); padding-top: 0.6rem; border-top: 1px dashed var(--border-strong); }
+.sv-chart { width: 100%; height: auto; display: block; }
+.sv-band { fill: rgba(60, 146, 132, 0.12); }
+.sv-line { fill: none; stroke: var(--leaf); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+.sv-dot { fill: var(--copper); stroke: #FFFFFF; stroke-width: 2; }
+.sv-axis { stroke: var(--border-strong); stroke-width: 1; }
+.sv-t { font-size: 10.5px; fill: var(--muted); font-family: var(--font-body); }
+.sv-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.sv-tag { font-size: 0.76rem; font-weight: 600; padding: 0.25rem 0.65rem; border-radius: 999px; background: var(--leaf-tint); color: var(--leaf); }
+.sv-tag.is-alert { background: rgba(214, 155, 109, 0.18); color: #82461E; }
+.sv-hub { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 0.9rem; border-radius: 12px; background: linear-gradient(160deg, #1E4A45 0%, #12302D 100%); color: #FFFFFF; }
+.sv-hub .ig-icon { background: rgba(255, 255, 255, 0.12); color: #FFFFFF; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18); }
+.sv-hub b, .sv-chip b { display: block; font-family: var(--font-display); font-size: 0.9rem; font-weight: 600; letter-spacing: -0.01em; }
+.sv-hub small { display: block; font-size: 0.78rem; color: rgba(255, 255, 255, 0.78); }
+.sv-chips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; position: relative; }
+.sv-chip { display: flex; align-items: flex-start; gap: 0.55rem; padding: 0.65rem 0.7rem; border-radius: 12px; background: #FFFFFF; border: 1px solid var(--border); min-width: 0; }
+.sv-chip.is-key { border-color: rgba(45, 103, 97, 0.35); box-shadow: 0 0 0 3px rgba(60, 146, 132, 0.08); }
+.sv-chip .ig-icon { width: 30px; height: 30px; flex: none; }
+.sv-chip .ig-icon svg { width: 17px; height: 17px; }
+.sv-chip b { color: var(--ink); font-size: 0.82rem; line-height: 1.25; }
+.sv-chip small { display: block; font-size: 0.74rem; color: var(--muted); line-height: 1.35; margin-top: 0.1rem; }
+.sv-stages { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: relative; padding-top: 0.2rem; }
+.sv-stages::before { content: ""; position: absolute; top: calc(0.2rem + 7px); left: 12.5%; right: 12.5%; height: 2px; background: linear-gradient(90deg, var(--leaf-light), var(--copper)); }
+.sv-stages li { display: grid; justify-items: center; gap: 0.45rem; text-align: center; position: relative; }
+.sv-stages b { font-size: 0.76rem; font-weight: 600; color: var(--ink); line-height: 1.3; }
+.sv-node { width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF; border: 3px solid var(--leaf-light); }
+.sv-node.is-hot { border-color: var(--copper); box-shadow: 0 0 0 5px rgba(214, 155, 109, 0.2); }
+.sv-campaign { font-size: 0.8rem; color: var(--text-soft); text-align: center; }
+.sv-query { display: flex; align-items: center; gap: 0.55rem; padding: 0.55rem 0.8rem; border-radius: 999px; background: #FFFFFF; border: 1px solid var(--border-strong); font-size: 0.8rem; color: var(--text-soft); }
+.sv-query svg { width: 16px; height: 16px; flex: none; color: var(--leaf); }
+.sv-row { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 0.35rem; }
+.sv-arrow { width: 14px; height: 2px; background: var(--border-strong); position: relative; }
+.sv-arrow::after { content: ""; position: absolute; right: -1px; top: -3px; border: 4px solid transparent; border-left: 5px solid var(--border-strong); border-right: 0; }
+.sv-row .sv-chip { flex-direction: column; gap: 0.4rem; }
+@media (max-width: 560px) {
+  .sv-chips { grid-template-columns: 1fr; }
+  .sv-row { grid-template-columns: 1fr; }
+  .sv-arrow { width: 2px; height: 12px; justify-self: center; }
+  .sv-arrow::after { right: -3px; top: auto; bottom: -1px; border: 4px solid transparent; border-top: 5px solid var(--border-strong); border-bottom: 0; }
+  .sv-row .sv-chip { flex-direction: row; }
+  .sv-t { font-size: 16px; }
+}
+.sv-panel { max-width: none; }
+.sv-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem; }
+.sv-tile { padding: 0.8rem 0.85rem; border-radius: 12px; background: #FFFFFF; border: 1px solid var(--border); display: grid; gap: 0.5rem; }
+.sv-tile b { font-family: var(--font-display); font-size: 0.86rem; font-weight: 600; color: var(--ink); }
+.sv-tile svg.sv-spark { width: 100%; height: 34px; }
+.sv-spark path { fill: none; stroke: var(--leaf-light); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sv-spark .is-warn { stroke: var(--copper); }
+.sv-head { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.sv-head b { font-family: var(--font-display); color: var(--ink); font-size: 0.95rem; }
+@media (max-width: 700px) { .sv-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Leader card without a photo yet: initials on a brand gradient */
+.leader-monogram {
+  width: 100%; aspect-ratio: 4 / 5; border-radius: var(--radius); display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 30% 20%, #3C9284 0%, #2D6761 45%, #12302D 100%);
+  color: rgba(255, 255, 255, 0.92); font-family: var(--font-display); font-weight: 600; font-size: clamp(2.4rem, 5vw, 3.4rem); letter-spacing: 0.02em;
+  border: 1px solid var(--border);
+}
+.sdw-cert-note { color: var(--text-soft); max-width: 46rem; }
+.walk-card { display: flex; flex-direction: column; gap: 0.6rem; }
+.walk-card .btn { margin-top: auto; align-self: flex-start; }
+.request-panel { max-width: 46rem; }
