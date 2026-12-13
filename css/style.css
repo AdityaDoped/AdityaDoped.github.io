@@ -3427,3 +3427,76 @@ main > section.section-light:nth-of-type(even) {
 .section-head + .ig { margin-top: 0; margin-bottom: 2.25rem; }
 .sdw-split > .ig { margin-top: 0; align-self: center; }
 .trust-copy .ig, .stack .ig { margin-top: 0; }
+
+/* ==========================================================================
+   AI across products (copy from the 13 Dec 2026 AI content doc)
+   ========================================================================== */
+/* Homepage: one AI layer, shared across products */
+.ai-shared { margin-top: 2rem; padding: clamp(1.25rem, 3vw, 2rem); border-radius: 20px; border: 1px solid rgba(45, 103, 97, 0.22);
+  background: radial-gradient(70% 90% at 0% 0%, rgba(60, 146, 132, 0.12) 0%, rgba(60, 146, 132, 0) 70%), radial-gradient(60% 80% at 100% 100%, rgba(214, 155, 109, 0.12) 0%, rgba(214, 155, 109, 0) 70%), #FFFFFF;
+  box-shadow: var(--shadow-lift); }
+.ai-shared-head { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.4rem; }
+.ai-shared-head h3 { font-family: var(--font-display); font-size: clamp(1.2rem, 2vw, 1.45rem); letter-spacing: -0.02em; color: var(--ink); margin-bottom: 0.3rem; }
+.ai-shared-head p { color: var(--text-soft); max-width: 46rem; }
+.ai-shared-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.ai-pair { padding: 1.2rem 1.25rem 1.3rem; border-radius: 16px; background: #FFFFFF; border: 1px solid var(--border); box-shadow: var(--shadow-crisp); }
+.ai-pair h4 { margin: 0.7rem 0 0.35rem; font-family: var(--font-display); font-size: 1.02rem; color: var(--ink); }
+.ai-pair p { font-size: 0.9rem; color: var(--muted); }
+.ai-pair-tags { display: flex; align-items: center; gap: 0.35rem; }
+.ai-pair-tags span:not(.ai-plus) { padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; }
+.ai-pair-tags .is-ems { background: var(--leaf-tint); color: var(--leaf); }
+.ai-pair-tags .is-ndr { background: #12302D; color: #FFFFFF; }
+.ai-pair-tags .is-sdwan { background: rgba(214, 155, 109, 0.18); color: #82461E; }
+.ai-plus { color: var(--muted); font-weight: 600; }
+
+/* SD-WAN: AI that sees link problems coming */
+.ai-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.ai-card { padding: 1.25rem; border-radius: 16px; background: #FFFFFF; border: 1px solid var(--border); box-shadow: var(--shadow-crisp); }
+.ai-card h3 { margin: 0.75rem 0 0.35rem; font-family: var(--font-display); font-size: 1rem; letter-spacing: -0.01em; color: var(--ink); }
+.ai-card p { font-size: 0.88rem; color: var(--muted); }
+.ai-card-icon { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--leaf-tint); color: var(--leaf); box-shadow: inset 0 0 0 1px rgba(45, 103, 97, 0.12); }
+.ai-card-icon svg { width: 20px; height: 20px; }
+.ai-card.is-feature { grid-column: span 2; display: grid; grid-template-columns: 1fr; gap: 0.5rem; border-color: rgba(45, 103, 97, 0.3);
+  background: radial-gradient(70% 90% at 100% 0%, rgba(60, 146, 132, 0.10) 0%, rgba(60, 146, 132, 0) 70%), #FFFFFF; }
+.ai-card.is-feature .ai-card-icon { background: linear-gradient(160deg, #1E4A45 0%, #12302D 100%); color: #FFFFFF; }
+.ai-chart-wrap { margin: 0.25rem 0 0; }
+.ai-chart { width: 100%; height: auto; display: block; font-family: var(--font-body, inherit); }
+.ai-chart-axis { stroke: #C9D6D3; stroke-width: 1; }
+.ai-chart-threshold { stroke: #B97A4A; stroke-width: 1.2; stroke-dasharray: 4 4; opacity: 0.8; }
+.ai-chart-a { fill: none; stroke: #C98D5F; stroke-width: 2.6; stroke-linecap: round; }
+.ai-chart-b { fill: none; stroke: #2D6761; stroke-width: 2.6; stroke-linecap: round; }
+.ai-chart-mark { stroke: #2D6761; stroke-width: 1.2; stroke-dasharray: 3 3; }
+.ai-chart-dot { fill: #FFFFFF; stroke: #2D6761; stroke-width: 2.5; }
+.ai-chart-label { font-size: 11px; fill: #52625F; }
+.ai-chart-note { font-size: 12px; font-weight: 600; fill: #2D6761; }
+.ai-chart-key { font-size: 11.5px; font-weight: 600; }
+.ai-chart-key.is-a { fill: #8A4F25; }
+.ai-chart-key.is-b { fill: #2D6761; }
+
+/* Industry pages: "How AI helps" line */
+.sector-ai { display: flex; align-items: flex-start; gap: 0.8rem; max-width: 52rem; margin: -0.5rem 0 2rem; padding: 0.95rem 1.15rem; border-radius: 14px;
+  background: linear-gradient(90deg, rgba(60, 146, 132, 0.10) 0%, rgba(214, 155, 109, 0.08) 100%); border: 1px solid rgba(45, 103, 97, 0.18); color: var(--text-soft); }
+.sector-ai strong { color: var(--ink); }
+.sector-ai-icon { flex: none; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: var(--leaf); color: #FFFFFF; }
+.sector-ai-icon svg { width: 16px; height: 16px; }
+
+/* Trust centre: How we use AI */
+.ai-principles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.ai-principle { padding: 1.3rem; border-radius: 16px; background: #FFFFFF; border: 1px solid var(--border); box-shadow: var(--shadow-crisp); }
+.ai-principle h3 { margin: 0.85rem 0 0.35rem; font-family: var(--font-display); font-size: 1.02rem; color: var(--ink); }
+.ai-principle p { font-size: 0.9rem; color: var(--muted); }
+
+@media (max-width: 1000px) {
+  .ai-grid, .ai-principles { grid-template-columns: repeat(2, 1fr); }
+  .ai-shared-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .ai-grid, .ai-principles { grid-template-columns: 1fr; }
+  .ai-card.is-feature { grid-column: auto; }
+  .ai-shared-head { flex-direction: column; }
+}
+@media (max-width: 600px) {
+  .ai-chart-label { font-size: 16px; }
+  .ai-chart-note { font-size: 17px; }
+  .ai-chart-key { font-size: 16px; }
+}

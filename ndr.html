@@ -25,8 +25,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261212-visuals">
-  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261212-visuals">
+  <link rel="stylesheet" href="/css/style.css?v=20261213-ai">
+  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261213-ai">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -84,7 +84,10 @@
       "Attack campaign correlation",
       "MITRE ATT&CK-aligned detection mapping",
       "Live packet capture (PCAP) and forensic-ready workflows",
-      "Passive, out-of-band SPAN-based deployment"
+      "Passive, out-of-band SPAN-based deployment",
+      "AI alert prioritisation",
+      "AI investigation summaries",
+      "AI-guided response with analyst approval"
     ],
     "publisher": {
       "@id": "https://apricuslabs.io/#organization"
@@ -253,7 +256,7 @@
         <div class="section-head">
           <p class="eyebrow">Capabilities</p>
           <h2 class="section-title" id="capabilities-title">What Apricus NDR does</h2>
-          <p class="lede">Two jobs, done well: find attacker behaviour on the network, and give analysts the context and evidence to act on it.</p>
+          <p class="lede">Find attacker behaviour on the network, give analysts the context and evidence to act on it, and guide the response.</p>
         </div>
 
         <div class="cap-groups">
@@ -283,6 +286,10 @@
                 <dt>Attack surface intelligence</dt>
                 <dd>Visibility of exposure and attack surface that goes beyond traditional packet analytics.</dd>
               </div>
+              <div>
+                <dt>AI alert prioritisation</dt>
+                <dd>Ranks every detection by how unusual it is, how critical the asset is and what else is happening, so analysts start with the real dangers.</dd>
+              </div>
             </dl>
           </article>
 
@@ -307,6 +314,23 @@
               <div>
                 <dt>Live PCAP and forensic-ready workflows</dt>
                 <dd>Live packet capture supports deep forensic investigation and attack reconstruction from the same console.</dd>
+              </div>
+              <div>
+                <dt>AI investigation summaries</dt>
+                <dd>Turns each attack campaign into a plain-language timeline and summary that investigators and leadership can both read.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="panel cap-group cap-group-wide">
+            <div class="cap-group-head">
+              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <h3>Respond</h3>
+            </div>
+            <dl class="cap-list">
+              <div>
+                <dt>AI-guided response</dt>
+                <dd>Recommends containment steps, such as isolating a host or blocking an address, and carries them out once an analyst approves.</dd>
               </div>
             </dl>
           </article>
@@ -786,6 +810,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261212-visuals" defer></script>
+  <script src="/js/script.js?v=20261213-ai" defer></script>
 </body>
 </html>

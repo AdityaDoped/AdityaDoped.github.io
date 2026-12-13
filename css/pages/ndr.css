@@ -80,3 +80,4 @@
 .tile-static:hover { transform: none; border-color: var(--border); background: var(--surface); }
 .cta-band .btn-row { justify-content: center; }
 .page-hero .btn-row { margin-top: 1.75rem; }
+.cap-group-wide { grid-column: 1 / -1; }

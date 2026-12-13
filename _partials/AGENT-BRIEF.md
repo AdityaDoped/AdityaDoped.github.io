@@ -138,4 +138,8 @@ The page ends with a `.cta-band` section (h2 + p + `.btn-row`) before `</main>`.
 ## Infographics and background gradients
 - Section backgrounds carry soft teal (top) and copper (bottom) radial light; alternate sections mirror it. Keep washes under 0.10 opacity so contrast stays AA.
 - Infographics are HTML, not images, so they reflow on mobile: `figure.ig` with `.ig-flow` (nodes `.ig-node` joined by `.ig-link` with an optional `.ig-link-label`), `.ig-layers`/`.ig-band`, `.ig-bars`, `.ig-hub` + `.ig-sites`, `.ig-boundary`. Add `.is-vertical` to a flow for narrow columns. Every figure needs a `figcaption.ig-caption`.
-- Connectors animate a gentle dash; `prefers-reduced-motion` turns it off. Diagrams show only what each product does; they never draw data passing between products.
+- Connectors animate a gentle dash; `prefers-reduced-motion` turns it off. Products are bought and deployed separately; when run together they share AI insights (homepage "One AI layer, shared across products": fault or threat, predict then reroute, contain at the edge). Keep that framing.
+
+## AI copy (from Aditya's 13 Dec 2026 doc)
+- Client confirmed all new AI features are live (EMS assistant, baselines, change impact, summaries, ticket triage; all SD-WAN AI features; NDR prioritisation, summaries, guided response; cross-product AI) and approved the trust-centre "How we use AI" section.
+- Never add an "AI runs on-premise" claim. Re-check "up to 90% less alert noise" if the in-house AIOps replaces the licensed EMS. Automatic actions must stay switchable off (trust centre promise).
