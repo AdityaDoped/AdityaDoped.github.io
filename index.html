@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261213-seo">
-  <link rel="stylesheet" href="/css/pages/home.css?v=20261213-seo">
+  <link rel="stylesheet" href="/css/style.css?v=20261213-faq">
+  <link rel="stylesheet" href="/css/pages/home.css?v=20261213-faq">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -94,7 +94,7 @@
         "name": "Can Apricus products be deployed on-premise?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Apricus EMS is built for hybrid and cloud-native environments, and Apricus NDR uses software-based sensors that connect passively to a SPAN port on your network, without appliance-heavy hardware. To be confirmed: on-premise deployment of all three products in the customer's own data centre. Share your hosting requirements and we will recommend a deployment model."
+          "text": "Apricus EMS runs on your own servers on VMware or OpenStack, and Apricus NDR sensors are software installed on Ubuntu servers inside your network, working in on-premise, cloud and hybrid environments. Tell us your hosting rules, whether a department data centre, a State Data Centre or a cloud, and we will recommend a deployment model and sizing. More on deployment."
         }
       },
       {
@@ -102,7 +102,7 @@
         "name": "Does our data stay in India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Apricus Labs is an Indian company headquartered in Pune, and our information security management system is certified to ISO/IEC 27001:2022. To be confirmed: data-residency statement covering where customer data is stored and processed for on-premise and hosted deployments. If data residency is a requirement for your organisation, tell us during scoping and we will document how your deployment meets it."
+          "text": "In an on-premise deployment, yes. Logs, events, flow records, asset records and tickets are collected, processed and stored on your own infrastructure, so for Indian deployments the data stays in India, on systems you control. That also supports the CERT-In requirement to keep ICT logs within Indian jurisdiction. See data residency in the Trust centre."
         }
       },
       {
@@ -118,7 +118,7 @@
         "name": "How long does a typical deployment take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Timelines depend on the number of sites, devices and integrations in scope. Apricus NDR's software sensors use passive SPAN-based deployment, and Apricus SD-WAN supports zero-touch deployment, both of which reduce rollout effort and disruption. Typical deployment timelines per product: to be added. We agree a phased plan with you during scoping."
+          "text": "It depends on the number of sites, devices and integrations in scope, and we agree a phased plan with you during scoping. Apricus NDR’s passive, SPAN-based sensors and Apricus SD-WAN’s zero-touch deployment keep roll-out effort and disruption low. At IGR Maharashtra, Apricus SD-WAN connects 578 sites."
         }
       },
       {
@@ -384,7 +384,7 @@
         <!-- /ig:home-estate -->
 
         <!-- ai:shared -->
-        <div class="ai-shared">
+        <div class="ai-shared" id="ai-layer">
           <div class="ai-shared-head">
             <span class="ig-icon is-ink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span>
             <div>
@@ -693,13 +693,13 @@
           <details class="faq-item">
             <summary>Can Apricus products be deployed on-premise?</summary>
             <div class="faq-answer">
-              <p>Apricus EMS is built for hybrid and cloud-native environments, and Apricus NDR uses software-based sensors that connect passively to a SPAN port on your network, without appliance-heavy hardware. <span class="tbd">To be confirmed: on-premise deployment of all three products in the customer's own data centre.</span> Share your hosting requirements and we will recommend a deployment model.</p>
+              <p>Apricus EMS runs on your own servers on VMware or OpenStack, and Apricus NDR sensors are software installed on Ubuntu servers inside your network, working in on-premise, cloud and hybrid environments. Tell us your hosting rules, whether a department data centre, a State Data Centre or a cloud, and we will recommend a deployment model and sizing. <a href="/faq#deployment">More on deployment</a>.</p>
             </div>
           </details>
           <details class="faq-item">
             <summary>Does our data stay in India?</summary>
             <div class="faq-answer">
-              <p>Apricus Labs is an Indian company headquartered in Pune, and our information security management system is certified to ISO/IEC 27001:2022. <span class="tbd">To be confirmed: data-residency statement covering where customer data is stored and processed for on-premise and hosted deployments.</span> If data residency is a requirement for your organisation, tell us during scoping and we will document how your deployment meets it.</p>
+              <p>In an on-premise deployment, yes. Logs, events, flow records, asset records and tickets are collected, processed and stored on your own infrastructure, so for Indian deployments the data stays in India, on systems you control. That also supports the CERT-In requirement to keep ICT logs within Indian jurisdiction. See <a href="/trust#data-residency">data residency</a> in the Trust centre.</p>
             </div>
           </details>
           <details class="faq-item">
@@ -711,7 +711,7 @@
           <details class="faq-item">
             <summary>How long does a typical deployment take?</summary>
             <div class="faq-answer">
-              <p>Timelines depend on the number of sites, devices and integrations in scope. Apricus NDR's software sensors use passive SPAN-based deployment, and Apricus SD-WAN supports zero-touch deployment, both of which reduce rollout effort and disruption. Typical deployment timelines per product: <span class="tbd">to be added</span>. We agree a phased plan with you during scoping.</p>
+              <p>It depends on the number of sites, devices and integrations in scope, and we agree a phased plan with you during scoping. Apricus NDR&rsquo;s passive, SPAN-based sensors and Apricus SD-WAN&rsquo;s zero-touch deployment keep roll-out effort and disruption low. At <a href="/case-studies/igr-maharashtra-sd-wan">IGR Maharashtra</a>, Apricus SD-WAN connects 578 sites.</p>
             </div>
           </details>
           <details class="faq-item">
@@ -820,6 +820,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261213-seo" defer></script>
+  <script src="/js/script.js?v=20261213-faq" defer></script>
 </body>
 </html>

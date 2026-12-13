@@ -463,7 +463,7 @@
     dialog.querySelector('[data-view="form"]').hidden = false;
     dialog.querySelector('[data-view="done"]').hidden = true;
 
-    dialog.querySelector("[data-demo-eyebrow]").textContent = module ? product + " · " + module : product || "Apricus Labs";
+    dialog.querySelector("[data-demo-eyebrow]").textContent = module ? (product ? product + " · " + module : module) : product || "Apricus Labs";
     dialog.querySelector("#demo-title").textContent = title;
     dForm.elements.interest.value = interest || "Request a demo";
     dForm.elements.module.value = module;
