@@ -3108,6 +3108,7 @@ h3, h4 { letter-spacing: -0.008em; }
 .logo-chip { display: inline-flex; align-items: center; flex-shrink: 0; }
 /* Logos at their natural size (never enlarged, so they stay sharp) and in full colour */
 .logo-chip img { display: block; width: auto; height: auto; max-height: 61px; mix-blend-mode: multiply; }
+.logo-chip img.is-wide { max-height: 46px; }
 @media (prefers-reduced-motion: reduce) {
   .logo-marquee { overflow-x: auto; }
   .logo-marquee-inner { animation: none; }
