@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261214-fix">
-  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261214-fix">
+  <link rel="stylesheet" href="/css/style.css?v=20261214-clean">
+  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261214-clean">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -213,7 +213,7 @@
           <li class="nav-dropdown">
             <button class="nav-dropdown-toggle" type="button" aria-expanded="false">Resources <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
             <ul class="nav-dropdown-menu">
-              <li><a href="/resources">Guides &amp; datasheets</a></li>
+              <li><a href="/resources">Guides &amp; downloads</a></li>
               <li><a href="/customers">Customers &amp; case studies</a></li>
               <li><a href="/trust">Trust centre &amp; certifications</a></li>
               <li><a href="/faq">FAQ</a></li>
@@ -489,32 +489,6 @@
     </section>
 
     <!-- ===== MITRE ATT&CK coverage map ===== -->
-    <section class="section section-light" id="mitre-attack" aria-labelledby="mitre-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">MITRE ATT&amp;CK</p>
-          <h2 class="section-title" id="mitre-title">Detections mapped to MITRE ATT&amp;CK</h2>
-          <p class="lede">Every Apricus NDR detection is tagged with its MITRE ATT&amp;CK tactic, so analysts see which stage of an attack they are looking at and how far it has progressed. The 14 Enterprise tactics, in kill-chain order:</p>
-        </div>
-        <ol class="attack-grid" aria-label="The 14 MITRE ATT&amp;CK Enterprise tactics">
-          <li><span class="tactic-id">TA0043</span><h3>Reconnaissance</h3><p>Gathering information to plan an attack.</p></li>
-          <li><span class="tactic-id">TA0042</span><h3>Resource Development</h3><p>Establishing infrastructure and resources for operations.</p></li>
-          <li><span class="tactic-id">TA0001</span><h3>Initial Access</h3><p>Getting a first foothold in the network.</p></li>
-          <li><span class="tactic-id">TA0002</span><h3>Execution</h3><p>Running attacker-controlled code.</p></li>
-          <li><span class="tactic-id">TA0003</span><h3>Persistence</h3><p>Maintaining a foothold across restarts and changes.</p></li>
-          <li><span class="tactic-id">TA0004</span><h3>Privilege Escalation</h3><p>Gaining higher-level permissions.</p></li>
-          <li><span class="tactic-id">TA0005</span><h3>Defense Evasion</h3><p>Avoiding detection.</p></li>
-          <li><span class="tactic-id">TA0006</span><h3>Credential Access</h3><p>Stealing account names and passwords.</p></li>
-          <li><span class="tactic-id">TA0007</span><h3>Discovery</h3><p>Learning about the environment.</p></li>
-          <li><span class="tactic-id">TA0008</span><h3>Lateral Movement</h3><p>Moving between systems in the network.</p></li>
-          <li><span class="tactic-id">TA0009</span><h3>Collection</h3><p>Gathering data of interest.</p></li>
-          <li><span class="tactic-id">TA0011</span><h3>Command and Control</h3><p>Communicating with compromised systems.</p></li>
-          <li><span class="tactic-id">TA0010</span><h3>Exfiltration</h3><p>Stealing data out of the network.</p></li>
-          <li><span class="tactic-id">TA0040</span><h3>Impact</h3><p>Disrupting, manipulating or destroying systems and data.</p></li>
-        </ol>
-        <p class="attack-legend">MITRE ATT&amp;CK® is a registered trademark of The MITRE Corporation. Tactic names and IDs are from the ATT&amp;CK Enterprise matrix.</p>
-      </div>
-    </section>
 
     <!-- ===== Deployment ===== -->
     <section class="section section-white" id="deployment" aria-labelledby="deployment-title">
@@ -551,10 +525,6 @@
             <h3>Predictable scalability</h3>
             <p>Operational scalability that stays predictable as monitoring coverage grows.</p>
           </article>
-          <article class="feature-item">
-            <h3>No surprise billing during attacks</h3>
-            <p>Designed to minimise the commercial impact of abnormal traffic spikes during a cyberattack: predictable economics under pressure.</p>
-          </article>
         </div>
         <div class="module-cta">
           <p class="module-cta-text"><strong>Talk through a deployment on your network</strong><span>We map SPAN points, sensors and roll-out steps with your team during the demo.</span></p>
@@ -584,7 +554,6 @@
                 <tr><th scope="row">Platform delivery</th><td>Cloud-native SaaS platform with central management</td></tr>
                 <tr><th scope="row">Sensor form factors</th><td>Lightweight software sensor installed on an Ubuntu server, for on-premise, cloud and hybrid environments</td></tr>
                 <tr><th scope="row">Monitored traffic</th><td>Capacity tiers from under 1 Gbps to 20 Gbps, set by the volume of traffic you monitor</td></tr>
-                <tr><th scope="row">Packet and metadata retention</th><td>Set to your policy; storage is planned at sizing against the retention you need</td></tr>
                 <tr><th scope="row">Sensor hardware requirements</th><td>Ubuntu (latest stable release), at least 4 Intel CPU cores, 16 GB RAM and 500 GB storage, with two physical NICs: one for management, updates and cloud connectivity, and one dedicated to mirrored (SPAN) traffic. The monitoring NIC’s speed depends on the traffic volume sent to the sensor.</td></tr>
               </tbody>
             </table>
@@ -760,7 +729,7 @@
         <p>Walk through behavioural detection, threat hunting and forensic workflows with our engineers. We reply within one business day.</p>
         <div class="btn-row">
           <a class="btn btn-primary btn-lg" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-track="click_demo">Request an NDR demo</a>
-          <a class="btn btn-secondary btn-lg" href="/contact?interest=Capability%20deck#contact-form" data-track="click_deck">Download capability deck</a>
+          <a class="btn btn-secondary btn-lg" href="/contact?interest=Request%20a%20quote#contact-form" data-track="click_quote">Request a quote</a>
         </div>
       </div>
     </section>
@@ -836,6 +805,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261214-fix" defer></script>
+  <script src="/js/script.js?v=20261214-clean" defer></script>
 </body>
 </html>

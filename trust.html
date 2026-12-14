@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261214-fix">
-  <link rel="stylesheet" href="/css/pages/trust.css?v=20261214-fix">
+  <link rel="stylesheet" href="/css/style.css?v=20261214-clean">
+  <link rel="stylesheet" href="/css/pages/trust.css?v=20261214-clean">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -90,32 +90,42 @@
       {
         "@type": "Question",
         "name": "Is Apricus Labs ISO/IEC 27001 certified?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Apricus Labs Private Limited holds ISO/IEC 27001:2022 certificate no. IN/65227308/8715, issued by ICV Assessments Pvt. Ltd. on 24 August 2026 and valid until 23 August 2029, subject to surveillance audits." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Apricus Labs Private Limited holds ISO/IEC 27001:2022 certificate no. IN/65227308/8715, issued by ICV Assessments Pvt. Ltd. on 24 August 2026 and valid until 23 August 2029, subject to surveillance audits."
+        }
       },
       {
         "@type": "Question",
         "name": "Is Apricus Labs ISO 9001 certified?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Apricus Labs Private Limited holds ISO 9001:2015 certificate no. IN/61427307/5791 for its quality management system, issued by ICV Assessments Pvt. Ltd. on 24 August 2026 and valid until 23 August 2029, subject to surveillance audits." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Apricus Labs Private Limited holds ISO 9001:2015 certificate no. IN/61427307/5791 for its quality management system, issued by ICV Assessments Pvt. Ltd. on 24 August 2026 and valid until 23 August 2029, subject to surveillance audits."
+        }
       },
       {
         "@type": "Question",
         "name": "Can we download the certificates for a tender or vendor assessment?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The ISO/IEC 27001:2022, ISO 9001:2015, Make in India and GeM certificates can be downloaded as PDFs from the Apricus Labs trust centre. For surveillance status, Statement of Applicability extracts or other documents, email info@apricuslabs.in." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The ISO/IEC 27001:2022, ISO 9001:2015, Make in India and GeM certificates can be downloaded as PDFs from the Apricus Labs trust centre. For surveillance status, Statement of Applicability extracts or other documents, email info@apricuslabs.in."
+        }
       },
       {
         "@type": "Question",
         "name": "Where is our data stored when Apricus products are deployed on-premise?",
-        "acceptedAnswer": { "@type": "Answer", "text": "In an on-premise deployment the software runs on the customer’s own infrastructure, so the data it collects and processes stays in the customer’s environment, which is in India for Indian deployments." }
-      },
-      {
-        "@type": "Question",
-        "name": "Can we get VAPT or third-party security audit reports?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Email info@apricuslabs.in with your request and the product you are evaluating. We reply within one business day and will confirm which reports are available and the NDA required to share them." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In an on-premise deployment the software runs on the customer’s own infrastructure, so the data it collects and processes stays in the customer’s environment, which is in India for Indian deployments."
+        }
       },
       {
         "@type": "Question",
         "name": "How do I report a security vulnerability?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Email info@apricuslabs.in with “Security vulnerability report” in the subject line, including the affected product or URL, a description of the issue and steps to reproduce it." }
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Email info@apricuslabs.in with “Security vulnerability report” in the subject line, including the affected product or URL, a description of the issue and steps to reproduce it."
+        }
       }
     ]
   }
@@ -161,7 +171,7 @@
           <li class="nav-dropdown">
             <button class="nav-dropdown-toggle" type="button" aria-expanded="false">Resources <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
             <ul class="nav-dropdown-menu">
-              <li><a href="/resources">Guides &amp; datasheets</a></li>
+              <li><a href="/resources">Guides &amp; downloads</a></li>
               <li><a href="/customers">Customers &amp; case studies</a></li>
               <li><a href="/trust">Trust centre &amp; certifications</a></li>
               <li><a href="/faq">FAQ</a></li>
@@ -202,7 +212,6 @@
             <a class="pill" href="#data-residency">Data residency</a>
             <a class="pill" href="#ai">How we use AI</a>
             <a class="pill" href="#security-practices">Security practices</a>
-            <a class="pill" href="#security-testing">Security testing</a>
             <a class="pill" href="#support">Support &amp; SLAs</a>
             <a class="pill" href="#disclosure">Responsible disclosure</a>
             <a class="pill" href="#compliance">Compliance</a>
@@ -405,10 +414,6 @@
               <li>Retention follows the customer’s policy and regulatory obligations.</li>
             </ul>
           </div>
-          <div class="panel">
-            <h3>Hosted or hybrid deployment</h3>
-            <p>If part of your deployment is hosted, for example central management of Apricus NDR sensors, we set out the hosting location and the data that leaves your network for your chosen model during scoping, before you commit.</p>
-          </div>
         </div>
       </div>
     </section>
@@ -454,20 +459,6 @@
             <h3>Access control</h3>
             <p>The standard’s access-control, identity and privileged-access controls govern who can reach our systems and any customer information, and how that access is granted and removed.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-white" id="security-testing" aria-labelledby="testing-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Security testing</p>
-          <h2 class="section-title" id="testing-title">VAPT and third-party audit reports</h2>
-          <p class="lede">Public-sector buyers commonly ask for vulnerability assessment and penetration testing (VAPT) reports, and for audits by CERT-In empanelled auditors, before a product goes live.</p>
-        </div>
-        <div class="panel request-panel">
-          <h3>Request security reports</h3>
-          <p>Reports are shared with evaluating customers under a non-disclosure agreement. Email <a href="mailto:info@apricuslabs.in?subject=Security%20report%20request">info@apricuslabs.in</a> with your organisation, the product you are evaluating and the reports you need. We reply within one business day, confirm which reports are available and send the NDA.</p>
         </div>
       </div>
     </section>
@@ -592,10 +583,6 @@
             <div class="faq-answer"><p>In an on-premise deployment the software runs on the customer’s own infrastructure, so the data it collects and processes stays in the customer’s environment, which is in India for Indian deployments.</p></div>
           </details>
           <details class="faq-item">
-            <summary>Can we get VAPT or third-party security audit reports?</summary>
-            <div class="faq-answer"><p>Email info@apricuslabs.in with your request and the product you are evaluating. We reply within one business day and will confirm which reports are available and the NDA required to share them.</p></div>
-          </details>
-          <details class="faq-item">
             <summary>How do I report a security vulnerability?</summary>
             <div class="faq-answer"><p>Email info@apricuslabs.in with “Security vulnerability report” in the subject line, including the affected product or URL, a description of the issue and steps to reproduce it.</p></div>
           </details>
@@ -609,7 +596,7 @@
         <p>Send us your questionnaire or document list and we will send what your evaluation needs. We reply within one business day.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="/contact?interest=Request%20a%20demo#contact-form" data-track="click_demo">Request a demo</a>
-          <a class="btn btn-secondary" href="/contact?interest=Capability%20deck#contact-form" data-track="click_deck">Download capability deck</a>
+          <a class="btn btn-secondary" href="/contact?interest=Request%20a%20quote#contact-form" data-track="click_quote">Request a quote</a>
         </div>
       </div>
     </section>
@@ -685,6 +672,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261214-fix" defer></script>
+  <script src="/js/script.js?v=20261214-clean" defer></script>
 </body>
 </html>

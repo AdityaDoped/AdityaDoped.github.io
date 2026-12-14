@@ -3571,3 +3571,4 @@ main > section.section-light:nth-of-type(even) {
 .walk-card { display: flex; flex-direction: column; gap: 0.6rem; }
 .walk-card .btn { margin-top: auto; align-self: flex-start; }
 .request-panel { max-width: 46rem; }
+.form-status a.form-status-btn, .demo-form .form-status a.form-status-btn { display: flex; width: fit-content; margin: 0.75rem 0 0; color: var(--ink); text-decoration: none; }

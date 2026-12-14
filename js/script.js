@@ -86,9 +86,13 @@
       .map(function (k) { return k + ": " + data[k]; }).join("\n");
     var href = "mailto:" + CONFIG.CONTACT_EMAIL + "?subject=" +
       encodeURIComponent((data.interest || "Enquiry") + ", " + (data.organisation || data.name || "")) + "&body=" + encodeURIComponent(body);
-    var lead = err && err.message === "not-configured" ? "Our online form is being connected." : "Sorry, we couldn't send your request.";
-    return lead + ' Please email us at <a href="' + href + '">' + CONFIG.CONTACT_EMAIL + "</a>. Your details are pre-filled in the email.";
+    if (err && err.message === "not-configured") {
+      return '<strong>One last step.</strong> Send your request by email: your details are already filled in.' +
+        ' <a class="btn btn-primary btn-sm form-status-btn" href="' + href + '">Send by email</a>';
+    }
+    return "Sorry, we couldn't send your request. Please email us at <a href=\"" + href + "\">" + CONFIG.CONTACT_EMAIL + "</a>. Your details are pre-filled in the email.";
   }
+  function isHardFailure(err) { return !(err && err.message === "not-configured"); }
 
   if (CONFIG.GA4_ID) {
     var ga = document.createElement("script");
@@ -308,7 +312,7 @@
           location.href = CONFIG.THANK_YOU_URL + "?interest=" + encodeURIComponent(interest);
         })
         .catch(function (err) {
-          showStatus(leadFallback(data, err), true);
+          showStatus(leadFallback(data, err), isHardFailure(err));
           if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = submitBtn.dataset.label; }
         });
     });
@@ -506,7 +510,8 @@
       .then(function () { track("generate_lead", { interest: data.interest, product: data.product }); done(); })
       .catch(function (err) {
         dStatus.innerHTML = leadFallback(data, err);
-        dStatus.classList.add("is-visible", "is-error");
+        dStatus.classList.add("is-visible");
+        dStatus.classList.toggle("is-error", isHardFailure(err));
         dStatus.focus();
         dSubmit.disabled = false; dSubmit.textContent = dSubmit.dataset.label;
       });

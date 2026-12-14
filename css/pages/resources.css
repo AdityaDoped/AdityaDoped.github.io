@@ -152,3 +152,7 @@
   .faq-topics a { background: #FFFFFF; border: 1px solid var(--border); border-radius: 999px; padding: 0.4rem 0.85rem; font-size: 0.86rem; white-space: nowrap; }
   .faq-count { display: none; }
 }
+.resource-single { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem; align-items: center; }
+.resource-cover { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); box-shadow: 0 18px 40px -24px rgba(18, 48, 45, 0.35); }
+.resource-cover img { display: block; width: 100%; height: auto; }
+@media (max-width: 860px) { .resource-single { grid-template-columns: 1fr; } }
