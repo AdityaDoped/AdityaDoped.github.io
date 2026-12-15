@@ -82,7 +82,7 @@ for (const item of [...DIRS, ...FILES]) {
 })(path.join(dist, 'css'));
 
 // ---- sitemap.xml (generated from the published pages) ----
-const SITE = 'https://apricuslabs.io';
+const SITE = 'https://apricuslabsai.com';
 const NO_INDEX = new Set(['404.html', 'thank-you.html']);
 const pages = [];
 (function walk(dir) {

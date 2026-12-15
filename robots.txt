@@ -1,6 +1,6 @@
-# robots.txt — https://apricuslabs.io
+# robots.txt — https://apricuslabsai.com
 User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://apricuslabs.io/sitemap.xml
+Sitemap: https://apricuslabsai.com/sitemap.xml

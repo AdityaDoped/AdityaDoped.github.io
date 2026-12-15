@@ -1,4 +1,4 @@
-# Apricus Labs website — apricuslabs.io
+# Apricus Labs website — apricuslabsai.com
 
 Static HTML/CSS/JS site deployed on Vercel. No framework, no dependencies.
 
@@ -16,7 +16,7 @@ Opening the `.html` files directly from disk will not work: links and assets are
 from the published pages. Every `.html` file in the root, `industries/` and `resources/` is published automatically,
 except the drafts listed in `EXCLUDE_HTML` in `build.js`. `dist/` is not committed.
 
-`vercel.json` handles: clean URLs, `www.apricuslabs.io → apricuslabs.io` (also set the apex as primary domain in the Vercel dashboard),
+`vercel.json` handles: clean URLs, `www.apricuslabsai.com → apricuslabsai.com` (also set the apex as primary domain in the Vercel dashboard),
 redirects from the old certificate PDF names, security headers and caching. Vercel serves `404.html` for unknown URLs.
 
 ## Structure

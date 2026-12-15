@@ -8,8 +8,8 @@
   "redirects": [
     {
       "source": "/:path(.*)",
-      "has": [{ "type": "host", "value": "www.apricuslabs.io" }],
-      "destination": "https://apricuslabs.io/:path",
+      "has": [{ "type": "host", "value": "www.apricuslabsai.com" }],
+      "destination": "https://apricuslabsai.com/:path",
       "permanent": true
     },
     { "source": "/Make%20in%20india.pdf", "destination": "/certificates/make-in-india-declaration.pdf", "permanent": true },

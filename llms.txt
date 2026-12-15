@@ -4,42 +4,42 @@
 
 Legal name: Apricus Labs Private Limited. Registered office: Manjari Road, Manjari Bk, Pune 412307, Maharashtra, India.
 Certified to ISO/IEC 27001:2022 (certificate IN/65227308/8715, ICV Assessments, valid to 23 August 2029).
-Contact: info@apricuslabs.in. Website: https://apricuslabs.io
+Contact: info@apricuslabs.in. Website: https://apricuslabsai.com
 
 ## Products
-- [Apricus EMS: Enterprise Management System](https://apricuslabs.io/ems): AI-driven IT monitoring and operations: AIOps event correlation, SIEM & SOAR, network monitoring (NMS), application performance monitoring (APM), IT asset management (ITAM) and IT service management (ITSM).
-- [Apricus NDR: Network Detection and Response](https://apricuslabs.io/ndr): network traffic analytics for threat detection, investigation and response. Brochure (PDF): https://apricuslabs.io/downloads/apricus-ndr-brochure.pdf
-- [Apricus SD-WAN](https://apricuslabs.io/sd-wan): software-defined WAN connecting offices, data centres and remote sites over MPLS, broadband, Internet and 4G/5G with application-aware path selection and AI predictive path selection.
-- AI across products: each product is bought on its own; run together, Apricus EMS, NDR and SD-WAN share what they learn (fault or threat, predict then reroute, contain at the edge). Automatic actions run only where the customer allows, and every AI action is logged ([How we use AI](https://apricuslabs.io/trust#ai)).
+- [Apricus EMS: Enterprise Management System](https://apricuslabsai.com/ems): AI-driven IT monitoring and operations: AIOps event correlation, SIEM & SOAR, network monitoring (NMS), application performance monitoring (APM), IT asset management (ITAM) and IT service management (ITSM).
+- [Apricus NDR: Network Detection and Response](https://apricuslabsai.com/ndr): network traffic analytics for threat detection, investigation and response. Brochure (PDF): https://apricuslabsai.com/downloads/apricus-ndr-brochure.pdf
+- [Apricus SD-WAN](https://apricuslabsai.com/sd-wan): software-defined WAN connecting offices, data centres and remote sites over MPLS, broadband, Internet and 4G/5G with application-aware path selection and AI predictive path selection.
+- AI across products: each product is bought on its own; run together, Apricus EMS, NDR and SD-WAN share what they learn (fault or threat, predict then reroute, contain at the edge). Automatic actions run only where the customer allows, and every AI action is logged ([How we use AI](https://apricuslabsai.com/trust#ai)).
 
 ## Who we serve
-- [State government & PSUs](https://apricuslabs.io/industries/government-psu)
-- [Police & public safety](https://apricuslabs.io/industries/police)
-- [Power utilities](https://apricuslabs.io/industries/power-utilities)
-- [Telecom](https://apricuslabs.io/industries/telecom)
-- [Education](https://apricuslabs.io/industries/education)
-- [MSSPs & partners](https://apricuslabs.io/industries/mssp)
-- [Buying as a government organisation](https://apricuslabs.io/government)
+- [State government & PSUs](https://apricuslabsai.com/industries/government-psu)
+- [Police & public safety](https://apricuslabsai.com/industries/police)
+- [Power utilities](https://apricuslabsai.com/industries/power-utilities)
+- [Telecom](https://apricuslabsai.com/industries/telecom)
+- [Education](https://apricuslabsai.com/industries/education)
+- [MSSPs & partners](https://apricuslabsai.com/industries/mssp)
+- [Buying as a government organisation](https://apricuslabsai.com/government)
 
 ## Trust
-- [Trust centre & certifications](https://apricuslabs.io/trust): ISO/IEC 27001:2022, ISO 9001:2015, Make in India and GeM certificates (PDFs), data residency, security practices and support.
-- [Customers & case studies](https://apricuslabs.io/customers)
+- [Trust centre & certifications](https://apricuslabsai.com/trust): ISO/IEC 27001:2022, ISO 9001:2015, Make in India and GeM certificates (PDFs), data residency, security practices and support.
+- [Customers & case studies](https://apricuslabsai.com/customers)
 
 ## Case studies
-- [IGR, Government of Maharashtra: SD-WAN](https://apricuslabs.io/case-studies/igr-maharashtra-sd-wan): Apricus SD-WAN connects 578 sites of the Inspector General of Registration (750+ offices) over MPLS, broadband and LTE, with sub-second failover, IPsec encryption and central management.
-- [BESCOM: SD-WAN and IoT for smart grid connectivity](https://apricuslabs.io/case-studies/bescom-smart-grid-sd-wan): Apricus SD-WAN secures cellular M2M links from 3,000 substation sites to BESCOM's central SCADA system.
+- [IGR, Government of Maharashtra: SD-WAN](https://apricuslabsai.com/case-studies/igr-maharashtra-sd-wan): Apricus SD-WAN connects 578 sites of the Inspector General of Registration (750+ offices) over MPLS, broadband and LTE, with sub-second failover, IPsec encryption and central management.
+- [BESCOM: SD-WAN and IoT for smart grid connectivity](https://apricuslabsai.com/case-studies/bescom-smart-grid-sd-wan): Apricus SD-WAN secures cellular M2M links from 3,000 substation sites to BESCOM's central SCADA system.
 
 ## Use cases (concept notes prepared for the Government of Maharashtra)
-- [AIOps for Maharashtra government IT operations](https://apricuslabs.io/use-cases/maharashtra-aiops): Apricus EMS with AIOps for state data centres, networks and citizen services.
-- [NDR for Maharashtra government cyber defence](https://apricuslabs.io/use-cases/maharashtra-ndr): network visibility, threat detection and forensics for the State Cyber Department, MahaIT and departments.
+- [AIOps for Maharashtra government IT operations](https://apricuslabsai.com/use-cases/maharashtra-aiops): Apricus EMS with AIOps for state data centres, networks and citizen services.
+- [NDR for Maharashtra government cyber defence](https://apricuslabsai.com/use-cases/maharashtra-ndr): network visibility, threat detection and forensics for the State Cyber Department, MahaIT and departments.
 
 ## Guides
-- [What is NDR?](https://apricuslabs.io/resources/what-is-ndr)
-- [NDR vs EDR vs SIEM](https://apricuslabs.io/resources/ndr-vs-edr-vs-siem)
-- [SD-WAN vs MPLS](https://apricuslabs.io/resources/sd-wan-vs-mpls)
-- [CERT-In Directions (2022) explained](https://apricuslabs.io/resources/cert-in-directions-explained)
-- [FAQ](https://apricuslabs.io/faq)
+- [What is NDR?](https://apricuslabsai.com/resources/what-is-ndr)
+- [NDR vs EDR vs SIEM](https://apricuslabsai.com/resources/ndr-vs-edr-vs-siem)
+- [SD-WAN vs MPLS](https://apricuslabsai.com/resources/sd-wan-vs-mpls)
+- [CERT-In Directions (2022) explained](https://apricuslabsai.com/resources/cert-in-directions-explained)
+- [FAQ](https://apricuslabsai.com/faq)
 
 ## Company
-- [About Apricus Labs](https://apricuslabs.io/about)
-- [Contact / request a demo](https://apricuslabs.io/contact)
+- [About Apricus Labs](https://apricuslabsai.com/about)
+- [Contact / request a demo](https://apricuslabsai.com/contact)
