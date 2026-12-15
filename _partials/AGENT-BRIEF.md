@@ -1,7 +1,7 @@
 # Apricus Labs website overhaul — shared brief for every agent
 
 Project root: `C:\Users\Aditya-Asus\OneDrive\Desktop\apricus_website`
-Static HTML/CSS/JS site, deployed on Vercel at https://apricuslabs.io (cleanUrls on: `about.html` is served at `/about`;
+Static HTML/CSS/JS site, deployed on Vercel at https://apricuslabsai.com (cleanUrls on: `about.html` is served at `/about`;
 `industries/police.html` at `/industries/police`). Source change list: `Apricus Labs Website Changes - Dec 8 2026.pdf`.
 
 Quality bar: **every single detail top-notch** — senior enterprise B2B copy, flawless semantic HTML, accessible, responsive
@@ -45,7 +45,7 @@ Quality bar: **every single detail top-notch** — senior enterprise B2B copy, f
      > Apricus Labs is a Pune-based Indian technology company that builds AI-powered IT infrastructure products — Apricus EMS (Enterprise Management System), Apricus NDR (Network Detection and Response) and Apricus SD-WAN — for government, PSUs, police, telecom, power utilities, education and MSSPs.
 6. **Confirmed facts you MAY use:**
    - Registered office: Sr. No. 97, 7D/1A, Kumbharkar Vasti, Manjari Bk, Gopal Patti Haveli, Manjari Road, Pune 412307, Maharashtra, India.
-   - Email: info@apricuslabs.in (email stays on .in). Website: apricuslabs.io.
+   - Email: info@apricuslabs.in (email stays on .in). Website: apricuslabsai.com.
    - ISO/IEC 27001:2022 certified — certificate no. IN/65227308/8715, issued by ICV Assessments Pvt. Ltd., issued 24 Aug 2026,
      valid to 23 Aug 2029; scope: AI-based IT solutions, network security, IT management, IT security, cyber security,
      IT legal services, cloud security. PDF: `/certificates/apricus-labs-iso-27001-2022.pdf`.

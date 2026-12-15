@@ -88,9 +88,9 @@ Supply the fact → replace the placeholder (search the code for `class="tbd`). 
 - [ ] 3-minute product videos (3 empty frames on /resources)
 
 ## Off-site tasks from the change list (not code)
-- [ ] Vercel: set `apricuslabs.io` as primary domain (www redirect is also in `vercel.json`)
-- [ ] Google Search Console + Bing Webmaster Tools: verify and submit `https://apricuslabs.io/sitemap.xml`
-- [ ] Domain: email is on apricuslabs.in, site on .io — make apricuslabs.in redirect to apricuslabs.io (the .in site didn't load)
+- [ ] Vercel: set `apricuslabsai.com` as primary domain (www redirect is also in `vercel.json`)
+- [ ] Google Search Console + Bing Webmaster Tools: verify and submit `https://apricuslabsai.com/sitemap.xml`
+- [ ] Domain: email is on apricuslabs.in, site on .io — make apricuslabs.in redirect to apricuslabsai.com (the .in site didn't load)
 - [ ] GA4 + Microsoft Clarity IDs → `js/script.js` CONFIG; UTM tags on LinkedIn/email/press links
 - [ ] LinkedIn company page (weekly posts), Crunchbase & directories, GeM listing link, Gartner Peer Insights / PeerSpot / G2 reviews, press releases, Indian IT media articles
 - [ ] Monthly check: pages indexed, search clicks, demo requests, AI-tool mentions (ask 10 test questions), page speed
