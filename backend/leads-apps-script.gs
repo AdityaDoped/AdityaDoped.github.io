@@ -5,7 +5,8 @@
  * request from the website and saves it as a row in a private Google Sheet.
  * Only people the sheet is shared with (the Apricus Labs team) can see leads.
  * The website can add rows through this script but can never read them back.
- * Each new lead is also emailed to NOTIFY_EMAIL so sales hears about it at once.
+ * Each new lead is also emailed to NOTIFY_EMAIL so sales hears about it at once,
+ * with the complete lead list attached as an Excel file (ATTACH_EXCEL).
  *
  * SET-UP (about five minutes, once, on a laptop, signed in to the company
  * Google account that should own the leads):
@@ -40,7 +41,11 @@
 
 var SHEET_TITLE = 'Apricus Labs website leads';
 var SHEET_NAME = 'Leads';
-var NOTIFY_EMAIL = 'info@apricuslabs.in'; // '' turns the email alert off
+// Who gets an email for every new lead. Several addresses: separate with commas,
+// e.g. 'info@apricuslabs.in, colleague@example.com'. '' turns the email alert off.
+var NOTIFY_EMAIL = 'info@apricuslabs.in';
+// Attach the whole, up-to-date lead list as an Excel (.xlsx) file to every alert.
+var ATTACH_EXCEL = true;
 var TIME_ZONE = 'Asia/Kolkata';
 
 // Form field name, then column heading. Order here is the column order in the sheet.
@@ -99,8 +104,21 @@ function doPost(e) {
 
   if (NOTIFY_EMAIL) {
     try {
+      var attachments = [];
+      if (ATTACH_EXCEL) {
+        try {
+          var stamp = Utilities.formatDate(new Date(), TIME_ZONE, 'yyyy-MM-dd');
+          attachments.push(UrlFetchApp.fetch(
+            'https://docs.google.com/spreadsheets/d/' + book.getId() + '/export?format=xlsx',
+            { headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() } }
+          ).getBlob().setName(SHEET_TITLE + ' ' + stamp + '.xlsx'));
+        } catch (err) {
+          // No attachment this time; the email still goes out with the link.
+        }
+      }
       MailApp.sendEmail({
         to: NOTIFY_EMAIL,
+        attachments: attachments,
         replyTo: lead.email,
         subject: 'New website lead: ' + (lead.interest || 'Enquiry') + ', ' + lead.organisation,
         body: COLUMNS.filter(function (c) { return lead[c[0]]; })
@@ -122,6 +140,7 @@ function doGet() {
 // Run once from the editor: creates or finds the sheet, prepares the Leads tab,
 // and asks Google for the permissions the script needs.
 function setup() {
+  DriveApp.getRootFolder(); // asks for Drive access, needed to export the sheet as Excel
   var book = book_();
   leadsSheet_(book);
   Logger.log('Ready. Leads will be saved in: ' + book.getUrl());

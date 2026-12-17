@@ -3573,3 +3573,14 @@ main > section.section-light:nth-of-type(even) {
 .walk-card .btn { margin-top: auto; align-self: flex-start; }
 .request-panel { max-width: 46rem; }
 .form-status a.form-status-btn, .demo-form .form-status a.form-status-btn { display: flex; width: fit-content; margin: 0.75rem 0 0; color: var(--ink); text-decoration: none; }
+
+/* ---------- Privacy choices banner (js/script.js) ---------- */
+.privacy-banner { position: fixed; left: 1rem; bottom: 1rem; z-index: 1200; width: min(30rem, calc(100vw - 2rem)); padding: 1.15rem 1.25rem; background: #FFFFFF; color: var(--text-soft); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow-float, 0 20px 50px rgba(15, 40, 38, 0.18)); font-size: 0.88rem; line-height: 1.55; }
+.privacy-banner-title { font-family: var(--font-display); color: var(--ink); font-weight: 700; font-size: 1rem; margin-bottom: 0.35rem; }
+.privacy-banner a { color: var(--leaf); font-weight: 600; }
+.privacy-banner-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.6rem; margin-top: 0.9rem; }
+.footer-link-btn { background: none; border: 0; padding: 0; font: inherit; font-size: 0.8rem; color: inherit; cursor: pointer; text-decoration: none; }
+.footer-link-btn:hover, .footer-link-btn:focus-visible { text-decoration: underline; }
+@media print { .privacy-banner { display: none; } }
+.site-footer .footer-link-btn { color: rgba(255, 255, 255, 0.74); }
+.site-footer .footer-link-btn:hover, .site-footer .footer-link-btn:focus-visible { color: #FFFFFF; }

@@ -39,14 +39,31 @@
   /* ---------------- Lead delivery (contact page and demo pop-up) ----------------
    * A lead is sent to the private Google Sheet (LEADS_ENDPOINT) and, if set up, as
    * an email copy (Web3Forms). Nothing about a lead is kept in the website itself. */
+  /* ---------------- Privacy choice (asked before anything optional is stored) ----------------
+   * "all": campaign tags are remembered for the visit and analytics (if configured) may run.
+   * "essential": nothing optional is stored or loaded. Only the choice itself is remembered. */
+  var CONSENT_KEY = "apricus_privacy_choice_v1";
+  function getConsent() { try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; } }
+  function setConsent(v) { try { localStorage.setItem(CONSENT_KEY, v); } catch (e) {} }
+
   var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign"];
+  var landingTags = {};
   try {
     var landing = new URLSearchParams(location.search);
-    UTM_KEYS.forEach(function (k) { if (landing.get(k)) sessionStorage.setItem("apricus_" + k, landing.get(k).slice(0, 100)); });
-  } catch (e) { /* storage unavailable: campaign tags are simply not recorded */ }
+    UTM_KEYS.forEach(function (k) { if (landing.get(k)) landingTags[k] = landing.get(k).slice(0, 100); });
+  } catch (e) {}
+  function rememberCampaign() {
+    try { UTM_KEYS.forEach(function (k) { if (landingTags[k]) sessionStorage.setItem("apricus_" + k, landingTags[k]); }); } catch (e) {}
+  }
+  function forgetCampaign() {
+    try { UTM_KEYS.forEach(function (k) { sessionStorage.removeItem("apricus_" + k); }); } catch (e) {}
+  }
+  if (getConsent() === "all") rememberCampaign();
 
   function sendLead(data) {
     data.page = data.page || location.pathname;
+    // Record when and how consent was given, with the lead itself.
+    if (data.consent) data.consent = "Yes, " + new Date().toISOString() + " (privacy choice: " + (getConsent() || "not made") + ")";
     UTM_KEYS.forEach(function (k) {
       try { var v = sessionStorage.getItem("apricus_" + k); if (v && !data[k]) data[k] = v; } catch (e) {}
     });
@@ -94,23 +111,79 @@
   }
   function isHardFailure(err) { return !(err && err.message === "not-configured"); }
 
-  if (CONFIG.GA4_ID) {
-    var ga = document.createElement("script");
-    ga.async = true;
-    ga.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CONFIG.GA4_ID);
-    document.head.appendChild(ga);
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("js", new Date());
-    window.gtag("config", CONFIG.GA4_ID, { anonymize_ip: true });
+  // Analytics load only after the visitor accepts optional cookies.
+  var analyticsLoaded = false;
+  function loadAnalytics() {
+    if (analyticsLoaded) return;
+    analyticsLoaded = true;
+    if (CONFIG.GA4_ID) {
+      var ga = document.createElement("script");
+      ga.async = true;
+      ga.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CONFIG.GA4_ID);
+      document.head.appendChild(ga);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", CONFIG.GA4_ID, { anonymize_ip: true });
+    }
+    if (CONFIG.CLARITY_ID) {
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", CONFIG.CLARITY_ID);
+    }
   }
-  if (CONFIG.CLARITY_ID) {
-    (function (c, l, a, r, i, t, y) {
-      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-    })(window, document, "clarity", "script", CONFIG.CLARITY_ID);
-  }
+  if (getConsent() === "all") loadAnalytics();
+
+  /* ---------------- Privacy banner: asked on the first visit, reopened from the footer ---------------- */
+  (function privacyBanner() {
+    var base = CONFIG.THANK_YOU_URL.replace(/\/thank-you\/?$/, "");
+    var bar = null;
+    function close() { if (bar) { bar.remove(); bar = null; } }
+    function choose(v) {
+      setConsent(v);
+      if (v === "all") { rememberCampaign(); loadAnalytics(); }
+      else {
+        forgetCampaign();
+        // Analytics that already started stop on the next page load.
+        if (analyticsLoaded) { close(); location.reload(); return; }
+      }
+      close();
+    }
+    function open(focus) {
+      if (bar) return;
+      bar = document.createElement("section");
+      bar.className = "privacy-banner";
+      bar.setAttribute("role", "dialog");
+      bar.setAttribute("aria-live", "polite");
+      bar.setAttribute("aria-labelledby", "privacy-banner-title");
+      bar.innerHTML =
+        '<p class="privacy-banner-title" id="privacy-banner-title">Your privacy choices</p>' +
+        "<p>This website does not need cookies to work, and we collect nothing about you without asking. " +
+        "With your permission we remember which campaign brought you here and measure how the site is used, to improve it. " +
+        "Forms send your details to us only when you submit them, with your consent. " +
+        '<a href="' + base + '/privacy#cookies">Privacy Policy</a></p>' +
+        '<div class="privacy-banner-actions">' +
+        '<button type="button" class="btn btn-secondary btn-sm" data-choice="essential">Essential only</button>' +
+        '<button type="button" class="btn btn-primary btn-sm" data-choice="all">Accept all</button>' +
+        "</div>";
+      bar.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-choice]");
+        if (b) choose(b.getAttribute("data-choice"));
+      });
+      document.body.appendChild(bar);
+      if (focus) bar.querySelector("[data-choice]").focus();
+    }
+    if (!getConsent()) open(false);
+    // "Privacy choices" link in every footer, to change the decision later.
+    document.querySelectorAll(".footer-bottom ul").forEach(function (ul) {
+      var li = document.createElement("li");
+      li.innerHTML = '<button type="button" class="footer-link-btn">Privacy choices</button>';
+      li.firstChild.addEventListener("click", function () { open(true); });
+      ul.appendChild(li);
+    });
+  })();
 
   // Click tracking: explicit data-track="event_name", plus calls, emails and downloads.
   document.addEventListener("click", function (e) {
