@@ -156,3 +156,10 @@
 .resource-cover { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); box-shadow: 0 18px 40px -24px rgba(18, 48, 45, 0.35); }
 .resource-cover img { display: block; width: 100%; height: auto; }
 @media (max-width: 860px) { .resource-single { grid-template-columns: 1fr; } }
+
+/* Blog: featured article */
+.blog-featured { display: grid; gap: 0.6rem; padding: clamp(1.5rem, 3vw, 2.25rem); text-decoration: none; box-shadow: var(--shadow-crisp); transition: transform .2s ease, box-shadow .2s ease; }
+.blog-featured:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.blog-featured h3 { font-size: clamp(1.3rem, 2.4vw, 1.75rem); margin: 0; color: var(--ink); }
+.blog-featured p { max-width: 48rem; }
+.blog-featured .tile-more { color: var(--leaf); font-weight: 600; }

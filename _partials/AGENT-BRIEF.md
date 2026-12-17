@@ -51,7 +51,7 @@ Quality bar: **every single detail top-notch** — senior enterprise B2B copy, f
      IT legal services, cloud security. PDF: `/certificates/apricus-labs-iso-27001-2022.pdf`.
    - ISO 9001:2015 badge and PDF `/certificates/apricus-labs-iso-9001-2015.pdf` (keep as displayed today; do not quote a certificate number/dates for it — use `<span class="tbd">`).
    - Make in India badge and PDF `/certificates/make-in-india-declaration.pdf` (keep as displayed; do not add claims beyond "Make in India").
-   - Leadership: Dr Shrikant Bankar — Founder, Chairman & Director; Shreyash Bhumkar — Co-Founder & Director; Aakash Chaudhari — Chief Executive Officer (CEO); Aditya Pawar — AI Research & Development; Akshay Karajagi — Marketing Executive. Contact on the contact page: +91 98506 89911 (Dr Bankar).
+   - Leadership: Dr Shrikant Bankar — Founder, Chairman & Director; Shreyash Bhumkar — Co-Founder & Director; Aakash Chaudhari — Chief Executive Officer (CEO); Aditya Pawar — AI Research & Development. Contact on the contact page: +91 98506 89911 (Dr Bankar).
    - Customers shown today (logos in `/assets/customers/*-logo.png`): BSNL, BESCOM, RailTel, Karnataka Police, Georgia Tech, Christ University, Govt. of Uttarakhand, NeSecure Telecom, ASM IBMR, Maharashtra Police.
      (NeSecure Telecom relationship — customer vs partner — is unconfirmed; don't call them a partner, don't elaborate.)
    - Existing product copy in `ems.html`, `ndr.html`, `sd-wan.html` is approved source material for capabilities. Claims like

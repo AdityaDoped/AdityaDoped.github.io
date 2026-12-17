@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261214-logos">
-  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261214-logos">
+  <link rel="stylesheet" href="/css/style.css?v=20261217-blog">
+  <link rel="stylesheet" href="/css/pages/ndr.css?v=20261217-blog">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -210,6 +210,7 @@
             </ul>
           </li>
           <li><a href="/government">Government Buyers</a></li>
+          <li><a href="/blog">Blog</a></li>
           <li class="nav-dropdown">
             <button class="nav-dropdown-toggle" type="button" aria-expanded="false">Resources <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
             <ul class="nav-dropdown-menu">
@@ -346,6 +347,40 @@
         <div class="module-cta">
           <p class="module-cta-text"><strong>See Apricus NDR find and explain threats</strong><span>Our engineers walk you through behavioural detection and guided threat hunting on traffic like yours.</span></p>
           <a class="btn btn-primary" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-demo data-product="Apricus NDR" data-module="Detection and threat hunting" data-track="click_demo">Request a demo<span class="visually-hidden">: Apricus NDR, Detection and threat hunting</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Infographics ===== -->
+    <section class="section section-showcase" id="ndr-at-a-glance" aria-labelledby="glance-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Apricus NDR at a glance</p>
+          <h2 class="section-title" id="glance-title">The gaps NDR closes, in three pictures</h2>
+          <p class="lede">Where today's security stack goes blind, how network detection and response fills the gap, and what autonomous NDR adds.</p>
+        </div>
+        <figure class="ndr-ig ndr-ig-wide">
+          <a href="/assets/images/ndr/infographics/ndr-challenges-resolved.webp" target="_blank" rel="noopener" aria-label="Open the full-size infographic: cyber security challenges resolved by NDR">
+            <img src="/assets/images/ndr/infographics/ndr-challenges-resolved.webp" srcset="/assets/images/ndr/infographics/ndr-challenges-resolved-960.webp 960w, /assets/images/ndr/infographics/ndr-challenges-resolved.webp 1920w" sizes="(max-width: 1240px) 100vw, 1180px" width="1920" height="1080" loading="lazy" decoding="async"
+              alt="Cyber security challenges resolved by NDR. Lack of visibility into lateral movement: NDR monitors east-west traffic across all layers, detecting anomalies in real time. Unmanaged and IoT/OT assets: NDR is agentless, securing everything that communicates on the network. SOC overload from alert fatigue: NDR prioritises alerts with behavioural context and reduces false positives. Zero-day and unknown threats: NDR uses behavioural analytics and ML models to detect anomalies without prior signatures. Shadow IT and unsanctioned SaaS: NDR detects unknown services and rogue communications automatically.">
+          </a>
+          <figcaption>Five problems security teams face, and how network detection and response answers each one.</figcaption>
+        </figure>
+        <div class="ndr-ig-pair">
+          <figure class="ndr-ig">
+            <a href="/assets/images/ndr/infographics/ndr-edr-xdr-stack.webp" target="_blank" rel="noopener" aria-label="Open the full-size infographic: EDR, XDR and NDR stack breakdown">
+              <img src="/assets/images/ndr/infographics/ndr-edr-xdr-stack-960.webp" srcset="/assets/images/ndr/infographics/ndr-edr-xdr-stack-960.webp 960w, /assets/images/ndr/infographics/ndr-edr-xdr-stack.webp 1920w" sizes="(max-width: 900px) 100vw, 580px" width="1920" height="1080" loading="lazy" decoding="async"
+                alt="Stack breakdown of EDR, XDR and NDR. EDR is agent-based at host level, XDR is agent and API based across domains, NDR is agentless at the deep network layer. Blind spot elimination: EDRs miss lateral movement and XDRs rely on telemetry sources, while NDR sees raw network traffic. Agentless detection suits unmanaged devices, IoT, OT, legacy systems and rogue assets. Ransomware kill chain visibility from initial access to lateral movement and exfiltration. NDR complements XDR with east-west and IoT/OT coverage.">
+            </a>
+            <figcaption>EDR, XDR and NDR: where each one looks, and what only the network can show.</figcaption>
+          </figure>
+          <figure class="ndr-ig">
+            <a href="/assets/images/ndr/infographics/ndr-autonomous.webp" target="_blank" rel="noopener" aria-label="Open the full-size infographic: autonomous NDR">
+              <img src="/assets/images/ndr/infographics/ndr-autonomous-960.webp" srcset="/assets/images/ndr/infographics/ndr-autonomous-960.webp 960w, /assets/images/ndr/infographics/ndr-autonomous.webp 1920w" sizes="(max-width: 900px) 100vw, 580px" width="1920" height="1080" loading="lazy" decoding="async"
+                alt="Autonomous NDR: let your network defend itself. Built on threat intelligence, behavioural analytics, automated playbooks and machine learning. Key capabilities: self-learning detection, signal correlation, autonomous response and continuous adaptation. Use cases: ransomware auto-containment, SaaS credential abuse and zero-day exploit defence.">
+            </a>
+            <figcaption>Autonomous NDR: self-learning detection and automated playbooks, with response actions run only where you allow them.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -778,6 +813,7 @@
           <ul>
             <li><a href="/trust">Trust centre &amp; certifications</a></li>
             <li><a href="/resources">Resources</a></li>
+            <li><a href="/blog">Blog</a></li>
             <li><a href="/faq">FAQ</a></li>
             <li><a href="mailto:info@apricuslabs.in">info@apricuslabs.in</a></li>
           </ul>
@@ -805,6 +841,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261214-logos" defer></script>
+  <script src="/js/script.js?v=20261217-blog" defer></script>
 </body>
 </html>

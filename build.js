@@ -15,7 +15,7 @@ const EXCLUDE_HTML = new Set([
 ]);
 
 // Folders copied as-is (assets, styles, scripts, documents, nested pages).
-const DIRS = ['css', 'js', 'assets', 'certificates', 'downloads', 'industries', 'resources', 'use-cases', 'case-studies', '.well-known'];
+const DIRS = ['css', 'js', 'assets', 'certificates', 'downloads', 'industries', 'resources', 'blog', 'use-cases', 'case-studies', '.well-known'];
 
 // Root-level non-HTML files to publish.
 const FILES = ['robots.txt', 'llms.txt', 'favicon.ico', 'site.webmanifest'];
@@ -97,7 +97,7 @@ const pages = [];
     pages.push(rel);
   }
 })(dist);
-const priority = (p) => (p === '' ? '1.0' : ['ems', 'ndr', 'sd-wan'].includes(p) ? '0.9' : p.startsWith('resources/') || p.startsWith('industries/') || p.startsWith('use-cases/') || p.startsWith('case-studies/') ? '0.7' : ['privacy', 'terms'].includes(p) ? '0.3' : '0.8');
+const priority = (p) => (p === '' ? '1.0' : ['ems', 'ndr', 'sd-wan'].includes(p) ? '0.9' : p.startsWith('resources/') || p.startsWith('blog/') || p.startsWith('industries/') || p.startsWith('use-cases/') || p.startsWith('case-studies/') ? '0.7' : ['privacy', 'terms'].includes(p) ? '0.3' : '0.8');
 const today = new Date().toISOString().slice(0, 10);
 // lastmod = the date the page's source file last changed in git (falls back to today).
 const { execFileSync } = require('child_process');

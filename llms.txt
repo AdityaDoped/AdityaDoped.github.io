@@ -33,7 +33,12 @@ Contact: info@apricuslabs.in. Website: https://apricuslabsai.com
 - [AIOps for Maharashtra government IT operations](https://apricuslabsai.com/use-cases/maharashtra-aiops): Apricus EMS with AIOps for state data centres, networks and citizen services.
 - [NDR for Maharashtra government cyber defence](https://apricuslabsai.com/use-cases/maharashtra-ndr): network visibility, threat detection and forensics for the State Cyber Department, MahaIT and departments.
 
-## Guides
+## AI implementation
+- [AI we build and deliver](https://apricuslabsai.com/about#ai): custom AI systems for government and enterprises, on cloud or fully on-premises: private LLMs, knowledge assistants (RAG), agentic AI, predictive analytics, computer vision, document and language AI.
+
+## Blog and guides
+- [Blog](https://apricuslabsai.com/blog)
+- [Implementing AI in government and enterprise IT: a practical roadmap](https://apricuslabsai.com/blog/ai-implementation-roadmap)
 - [What is NDR?](https://apricuslabsai.com/resources/what-is-ndr)
 - [NDR vs EDR vs SIEM](https://apricuslabsai.com/resources/ndr-vs-edr-vs-siem)
 - [SD-WAN vs MPLS](https://apricuslabsai.com/resources/sd-wan-vs-mpls)

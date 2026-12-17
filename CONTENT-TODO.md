@@ -30,7 +30,7 @@ Supply the fact → replace the placeholder (search the code for `class="tbd`). 
 - [ ] Devices monitored · Sites connected · Years in operation · States served
 
 ## Leadership & company (about, careers, partners)
-- [ ] **Photos** of Aditya Pawar (AI R&D), Akshay Karajagi (Marketing) — Dr Bankar, Shreyash Bhumkar and Aakash Chaudhari are done
+- [ ] **Photos** of Aditya Pawar (AI R&D) — Dr Bankar, Shreyash Bhumkar and Aakash Chaudhari are done
 - [ ] Bio for each leader (2–3 lines) and LinkedIn URLs
 - [ ] Milestones: founding, first product release, first government deployment, ISO 9001 date
 - [ ] Press kit / announcements
@@ -111,7 +111,7 @@ Unconfirmed facts were taken out rather than guessed. Re-add these once confirme
 - Case studies: police, telecom, education (customer-approved). Customer logo approvals.
 - Government: GeM product listing links; tender document turnaround; Make in India declaration details (products, class, date).
 - Trust: SLA response/resolution times, support hours, phone/portal; VAPT details (products, tester, CERT-In empanelment, date); hosted/cloud options, telemetry, air-gapped support.
-- About: Akshay Karajagi photo (initials tile for now); Shreyash Bhumkar LinkedIn; first product and first government deployment dates; press kit.
+- About: Shreyash Bhumkar LinkedIn; first product and first government deployment dates; press kit.
 - Contact/careers: central sales number, business hours, open roles.
 - Resources: EMS and SD-WAN datasheets and capability deck must exist (offered on request); product videos.
 - Partners: partner logos with written approval.

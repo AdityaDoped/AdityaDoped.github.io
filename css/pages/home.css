@@ -153,3 +153,8 @@
 .trust-strip .trust-logos img { filter: grayscale(1) contrast(1.05); mix-blend-mode: multiply; opacity: 0.72; }
 .trust-strip .trust-logos img:hover { filter: none; opacity: 1; }
 .trust-strip .trust-badges a:hover { background: #FFFFFF; color: var(--leaf); }
+
+/* AI implementation section */
+#ai-implementation .ai-impl-steps { margin-top: 1.5rem; }
+#ai-implementation .steps p { color: var(--muted); font-size: 0.9rem; }
+#ai-implementation .ai-impl-note { margin: 1.25rem 0 1.5rem; color: var(--text-soft); max-width: 52rem; }

@@ -84,3 +84,14 @@
 
 /* Walkthrough illustrations: shared .sv-* styles live in style.css */
 @media (min-width: 900px) { .walkthrough .step-visual { justify-self: end; } }
+
+/* Infographics (dark artwork, framed for the light theme) */
+.ndr-ig { margin: 0; display: grid; gap: 0.7rem; }
+.ndr-ig a { display: block; border-radius: 18px; overflow: hidden; background: #131C23; border: 1px solid rgba(45, 103, 97, 0.25); box-shadow: var(--shadow-float); transition: transform .25s ease, box-shadow .25s ease; }
+.ndr-ig a:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.ndr-ig a:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+.ndr-ig img { display: block; width: 100%; height: auto; }
+.ndr-ig figcaption { color: var(--text-soft); font-size: 0.92rem; text-align: center; }
+.ndr-ig-wide { margin-bottom: 1.75rem; }
+.ndr-ig-pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+@media (max-width: 900px) { .ndr-ig-pair { grid-template-columns: 1fr; } }
