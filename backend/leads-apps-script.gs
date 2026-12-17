@@ -43,9 +43,11 @@ var SHEET_TITLE = 'Apricus Labs website leads';
 var SHEET_NAME = 'Leads';
 // Who gets an email for every new lead. Several addresses: separate with commas,
 // e.g. 'info@apricuslabs.in, colleague@example.com'. '' turns the email alert off.
-var NOTIFY_EMAIL = 'info@apricuslabs.in';
+var NOTIFY_EMAIL = 'drshrikant.apricuslabs@gmail.com, aakash.apricuslabs@gmail.com';
 // Attach the whole, up-to-date lead list as an Excel (.xlsx) file to every alert.
 var ATTACH_EXCEL = true;
+// Google accounts that get edit access to the leads sheet (added when setup runs).
+var SHARE_WITH = ['drshrikant.apricuslabs@gmail.com', 'aakash.apricuslabs@gmail.com'];
 var TIME_ZONE = 'Asia/Kolkata';
 
 // Form field name, then column heading. Order here is the column order in the sheet.
@@ -143,6 +145,13 @@ function setup() {
   DriveApp.getRootFolder(); // asks for Drive access, needed to export the sheet as Excel
   var book = book_();
   leadsSheet_(book);
+  var me = Session.getEffectiveUser().getEmail().toLowerCase();
+  SHARE_WITH.forEach(function (email) {
+    if (email && email.toLowerCase() !== me) {
+      try { book.addEditor(email); Logger.log('Shared with ' + email); }
+      catch (err) { Logger.log('Could not share with ' + email + ': ' + err); }
+    }
+  });
   Logger.log('Ready. Leads will be saved in: ' + book.getUrl());
 }
 

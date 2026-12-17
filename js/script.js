@@ -11,7 +11,7 @@
     // team's "Apricus Labs website leads" Google Sheet (see backend/leads-apps-script.gs).
     // Every demo, datasheet and contact request is saved there; only people the sheet
     // is shared with can see it. Leave empty until the script is deployed.
-    LEADS_ENDPOINT: "",
+    LEADS_ENDPOINT: "https://script.google.com/macros/s/AKfycbz_wdAUuBPhnrxIbAMy2b7obZacuV1evtxwPXEb2QQvHTORhn1arrHOdiA8Zlp1DxYBTQ/exec",
     // Optional email copy of each lead via Web3Forms (free, https://web3forms.com).
     WEB3FORMS_ACCESS_KEY: "",
     // Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX"
