@@ -32,8 +32,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261217-leads">
-  <link rel="stylesheet" href="/css/pages/contact.css?v=20261217-leads">
+  <link rel="stylesheet" href="/css/style.css?v=20261217-phone">
+  <link rel="stylesheet" href="/css/pages/contact.css?v=20261217-phone">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -248,7 +248,12 @@
             <div class="form-row">
               <div class="field">
                 <label for="phone">Phone <span class="optional">(optional)</span></label>
-                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phone-error">
+                <div class="phone-group">
+                  <select id="phone_country" name="phone_country" aria-label="Country code" autocomplete="tel-country-code">
+                    <option value="+91" selected>+91 India</option>
+                  </select>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel-national" inputmode="numeric" maxlength="16" placeholder="10-digit number" aria-describedby="phone-error">
+                </div>
                 <span class="form-error" id="phone-error" data-error-for="phone"></span>
               </div>
               <div class="field">
@@ -527,6 +532,6 @@
   </footer>
   <!-- ===== /FOOTER ===== -->
 
-  <script src="/js/script.js?v=20261217-leads" defer></script>
+  <script src="/js/script.js?v=20261217-phone" defer></script>
 </body>
 </html>

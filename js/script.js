@@ -111,6 +111,51 @@
   }
   function isHardFailure(err) { return !(err && err.message === "not-configured"); }
 
+  /* ---------------- Phone: country code + up to 10 digits ---------------- */
+  var DIAL_CODES = [
+    ["+91", "India"], ["+971", "United Arab Emirates"], ["+966", "Saudi Arabia"], ["+974", "Qatar"], ["+968", "Oman"],
+    ["+965", "Kuwait"], ["+973", "Bahrain"], ["+977", "Nepal"], ["+975", "Bhutan"], ["+880", "Bangladesh"],
+    ["+94", "Sri Lanka"], ["+960", "Maldives"], ["+65", "Singapore"], ["+60", "Malaysia"], ["+62", "Indonesia"],
+    ["+66", "Thailand"], ["+84", "Vietnam"], ["+63", "Philippines"], ["+81", "Japan"], ["+82", "South Korea"],
+    ["+61", "Australia"], ["+64", "New Zealand"], ["+44", "United Kingdom"], ["+49", "Germany"], ["+33", "France"],
+    ["+31", "Netherlands"], ["+41", "Switzerland"], ["+353", "Ireland"], ["+1", "United States / Canada"],
+    ["+27", "South Africa"], ["+254", "Kenya"], ["+234", "Nigeria"], ["+20", "Egypt"]
+  ];
+  function dialOptions() {
+    return DIAL_CODES.map(function (c) {
+      return '<option value="' + c[0] + '"' + (c[0] === "+91" ? " selected" : "") + ">" + c[0] + " " + c[1] + "</option>";
+    }).join("");
+  }
+  // Keeps the number to digits only, at most 10; drops a pasted country code or leading 0.
+  function setupPhone(input, select) {
+    if (!input || !select) return;
+    if (select.options.length < 2) select.innerHTML = dialOptions();
+    input.addEventListener("input", function () {
+      var d = input.value.replace(/\D/g, "");
+      if (d.length > 10) {
+        var cc = select.value.replace(/\D/g, "");
+        if (d.indexOf(cc) === 0) d = d.slice(cc.length);
+        if (d.length > 10 && d.charAt(0) === "0") d = d.slice(1);
+      }
+      d = d.slice(0, 10);
+      if (input.value !== d) input.value = d;
+    });
+  }
+  function phoneError(input) {
+    var d = input.value.trim(), group = input.closest(".phone-group");
+    var cc = group && group.querySelector("select") ? group.querySelector("select").value : "+91";
+    if (!d) return "";
+    if (!/^\d+$/.test(d)) return "Use digits only.";
+    if (cc === "+91" && d.length !== 10) return "Enter a 10-digit mobile number.";
+    if (d.length < 6) return "Enter a valid phone number.";
+    return "";
+  }
+  // Sends the number as one value, e.g. "+91 9876543210".
+  function joinPhone(data) {
+    if (data.phone) data.phone = (data.phone_country || "+91") + " " + data.phone;
+    delete data.phone_country;
+  }
+
   // Analytics load only after the visitor accepts optional cookies.
   var analyticsLoaded = false;
   function loadAnalytics() {
@@ -337,10 +382,13 @@
       var msg = "";
       if (field.required && !v) msg = field.type === "checkbox" ? "Please confirm to continue." : "This field is required.";
       else if (field.type === "email" && v && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) msg = "Enter a valid email address.";
-      else if (field.type === "tel" && v && !/^[+()\d\s-]{7,20}$/.test(v)) msg = "Enter a valid phone number.";
+      else if (field.type === "tel") msg = phoneError(field);
       setError(field, msg);
       return !msg;
     }
+    var phoneInput = form.querySelector("#phone"), phoneCountry = form.querySelector("#phone_country");
+    setupPhone(phoneInput, phoneCountry);
+    if (phoneCountry) phoneCountry.addEventListener("change", function () { if (phoneInput.value) validate(phoneInput); });
     var fields = Array.prototype.slice.call(form.querySelectorAll("input, select, textarea")).filter(function (f) {
       return f.id && f.type !== "hidden" && !f.closest(".hp-field");
     });
@@ -374,6 +422,7 @@
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = v; });
       delete data.botcheck;
+      joinPhone(data);
       var interest = data.interest || "Enquiry";
       data.cta = "Contact page form";
 
@@ -440,6 +489,10 @@
           '<option value="">Select a product</option><option>Apricus EMS</option><option>Apricus NDR</option>' +
           '<option>Apricus SD-WAN</option><option>More than one product</option><option>Not sure yet</option></select>'
         : '<input id="demo-' + id + '" name="' + id + '" type="' + type + '" ' + attrs + ' aria-describedby="demo-' + id + '-error">';
+    if (type === "tel") {
+      input = '<div class="phone-group"><select id="demo-' + id + '_country" name="' + id + '_country" aria-label="Country code" autocomplete="tel-country-code">' +
+        dialOptions() + "</select>" + input + "</div>";
+    }
     return '<div class="field' + (wide ? " is-wide" : "") + '"><label for="demo-' + id + '">' + label + req + "</label>" + input +
       '<span class="form-error" id="demo-' + id + '-error" data-error-for="demo-' + id + '"></span></div>';
   }
@@ -461,7 +514,7 @@
             '<div class="demo-grid">' +
               field("name", "Name", "text", 'autocomplete="name" required maxlength="120"', true) +
               field("email", "Work email", "email", 'autocomplete="email" inputmode="email" required maxlength="160"', true) +
-              field("phone", "Phone", "tel", 'autocomplete="tel" inputmode="tel" required maxlength="20"', true) +
+              field("phone", "Phone", "tel", 'autocomplete="tel-national" inputmode="numeric" required maxlength="16" placeholder="10-digit number"', true) +
               field("organisation", "Organisation", "text", 'autocomplete="organization" required maxlength="160"', true) +
               field("job_title", "Job title", "text", 'autocomplete="organization-title" maxlength="120"', false) +
               field("product", "Product", "select", "required", true) +
@@ -489,6 +542,9 @@
     dForm = dialog.querySelector("form");
     dStatus = dForm.querySelector(".form-status");
     dSubmit = dForm.querySelector("[data-demo-submit]");
+    var dPhone = dForm.querySelector("#demo-phone"), dCountry = dForm.querySelector("#demo-phone_country");
+    setupPhone(dPhone, dCountry);
+    dCountry.addEventListener("change", function () { if (dPhone.value) dValidate(dPhone); });
     dFields = Array.prototype.slice.call(dForm.querySelectorAll("input, select, textarea")).filter(function (f) {
       return f.id && f.type !== "hidden" && !f.closest(".hp-field");
     });
@@ -516,7 +572,7 @@
     var msg = "";
     if (f.required && !v) msg = f.type === "checkbox" ? "Please confirm to continue." : f.tagName === "SELECT" ? "Please choose a product." : "This field is required.";
     else if (f.type === "email" && v && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) msg = "Enter a valid email address.";
-    else if (f.type === "tel" && v && !/^[+()\d\s-]{7,20}$/.test(v)) msg = "Enter a valid phone number.";
+    else if (f.type === "tel") msg = phoneError(f);
     dSetError(f, msg);
     return !msg;
   }
@@ -565,6 +621,7 @@
     new FormData(dForm).forEach(function (v, k) { data[k] = typeof v === "string" ? v.trim() : v; });
     var trapped = !!data.botcheck || Date.now() - dStarted < 2500;
     delete data.botcheck;
+    joinPhone(data);
 
     function done() {
       var first = (data.name || "").split(" ")[0];
