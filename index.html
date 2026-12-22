@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=20261217-phone">
-  <link rel="stylesheet" href="/css/pages/home.css?v=20261222-tagline">
+  <link rel="stylesheet" href="/css/pages/home.css?v=20261222-intro">
   <script>document.documentElement.classList.add('js')</script>
   <!-- Structured data: Organization (identical on every page) -->
   <script type="application/ld+json">
@@ -150,6 +150,56 @@
   </script>
 </head>
 <body>
+  <!-- Intro: about 2 seconds of the full logo when someone arrives from outside the site.
+       It hides itself with CSS alone, so it never sticks if JavaScript fails. -->
+  <div class="site-intro" id="site-intro" aria-hidden="true">
+    <div class="site-intro-inner">
+      <div class="site-intro-emblem">
+        <picture>
+          <source srcset="/assets/logo/web/intro-emblem.webp?v=20261222" type="image/webp">
+          <img src="/assets/logo/web/intro-emblem.png?v=20261222" alt="" width="720" height="655" fetchpriority="high" decoding="async">
+        </picture>
+        <span class="site-intro-sun"></span>
+      </div>
+      <picture class="site-intro-wordmark">
+        <source srcset="/assets/logo/web/intro-wordmark.webp?v=20261222" type="image/webp">
+        <img src="/assets/logo/web/intro-wordmark.png?v=20261222" alt="" width="691" height="74" decoding="async">
+      </picture>
+      <p class="site-intro-tagline">Creation for new Generation</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var intro = document.getElementById('site-intro');
+      if (!intro) return;
+      var root = document.documentElement;
+      var fromSite = false;
+      try { fromSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+      var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+      // Show it on arrival only: not when moving around the site or going back.
+      if (fromSite || (nav && nav.type === 'back_forward')) { intro.remove(); return; }
+      root.classList.add('intro-active');
+      var done = false;
+      function finish() {
+        if (done) return;
+        done = true;
+        root.classList.remove('intro-active');
+        intro.remove();
+      }
+      // Start the animation once the emblem has loaded (at most 0.6s wait), so it never plays over a blank image.
+      var img = intro.querySelector('.site-intro-emblem img');
+      var started = false;
+      function start() {
+        if (started) return;
+        started = true;
+        intro.classList.add('is-ready');
+        setTimeout(finish, 2100);
+      }
+      if (img.complete) start(); else { img.addEventListener('load', start); img.addEventListener('error', start); }
+      setTimeout(start, 600);
+      intro.addEventListener('animationend', function (e) { if (e.target === intro) finish(); });
+    })();
+  </script>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="nav-overlay" id="nav-overlay"></div>
 
