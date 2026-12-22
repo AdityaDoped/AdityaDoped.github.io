@@ -3,28 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>What Is NDR? Network Detection &amp; Response | Apricus Labs</title>
-  <meta name="description" content="What network detection and response (NDR) is and how it works (traffic capture, flow metadata, DPI, ML baselining, MITRE ATT&amp;CK), plus a buyer checklist.">
+  <title>What Is NDR? Network Detection and Response Explained | Apricus Labs</title>
+  <meta name="description" content="NDR watches traffic inside your network and flags attacks your firewall misses. How it works, how it differs from EDR and SIEM, and how to choose one in India.">
   <link rel="canonical" href="https://apricuslabsai.com/resources/what-is-ndr">
   <meta name="theme-color" content="#FFFFFF">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Aakash Chaudhari">
   <!-- Open Graph / social share -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Apricus Labs">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:title" content="What Is NDR? Network Detection &amp; Response | Apricus Labs">
-  <meta property="og:description" content="What network detection and response (NDR) is and how it works (traffic capture, flow metadata, DPI, ML baselining, MITRE ATT&amp;CK), plus a buyer checklist.">
+  <meta property="og:title" content="What Is NDR? Network Detection and Response Explained | Apricus Labs">
+  <meta property="og:description" content="NDR watches traffic inside your network and flags attacks your firewall misses. How it works, how it differs from EDR and SIEM, and how to choose one in India.">
   <meta property="og:url" content="https://apricuslabsai.com/resources/what-is-ndr">
   <meta property="og:image" content="https://apricuslabsai.com/assets/og/og-default.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Apricus Labs: AI-driven enterprise infrastructure">
+  <meta property="og:image:alt" content="How network detection and response works, explained by Apricus Labs">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="What Is NDR? Network Detection &amp; Response | Apricus Labs">
-  <meta name="twitter:description" content="What network detection and response (NDR) is and how it works (traffic capture, flow metadata, DPI, ML baselining, MITRE ATT&amp;CK), plus a buyer checklist.">
+  <meta name="twitter:title" content="What Is NDR? Network Detection and Response Explained | Apricus Labs">
+  <meta name="twitter:description" content="NDR watches traffic inside your network and flags attacks your firewall misses. How it works, how it differs from EDR and SIEM, and how to choose one in India.">
   <meta name="twitter:image" content="https://apricuslabsai.com/assets/og/og-default.jpg">
-  <meta name="twitter:image:alt" content="Apricus Labs: AI-driven enterprise infrastructure">
+  <meta name="twitter:image:alt" content="How network detection and response works, explained by Apricus Labs">
   <link rel="icon" href="/assets/logo/web/icon-192.png?v=20261222" type="image/png" sizes="192x192">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="/assets/logo/web/apple-touch-icon.png?v=20261222">
@@ -103,27 +104,39 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "@id": "https://apricuslabsai.com/resources/what-is-ndr#article",
-    "headline": "What is NDR? Network detection and response explained",
-    "description": "What network detection and response (NDR) is and how it works (traffic capture, flow metadata, DPI, ML baselining, MITRE ATT&CK), plus a buyer checklist.",
+    "headline": "What Is Network Detection and Response (NDR)? A Simple Guide for Indian Banks, Government and Enterprises",
+    "description": "NDR watches traffic inside your network and flags attacks your firewall misses. How it works, how it differs from EDR and SIEM, and how to choose one in India.",
     "url": "https://apricuslabsai.com/resources/what-is-ndr",
     "mainEntityOfPage": "https://apricuslabsai.com/resources/what-is-ndr",
     "inLanguage": "en-IN",
     "image": "https://apricuslabsai.com/assets/og/og-default.jpg",
     "datePublished": "2026-12-09",
-    "dateModified": "2026-12-09",
-    "wordCount": 1485,
-    "timeRequired": "PT7M",
+    "dateModified": "2026-12-22",
+    "timeRequired": "PT9M",
+    "keywords": "what is NDR, network detection and response, NDR vs EDR, NDR vs SIEM, how NDR works, NDR for banks, lateral movement detection, east-west traffic monitoring, NDR solution India",
     "author": {
-      "@id": "https://apricuslabsai.com/#organization"
+      "@type": "Person",
+      "@id": "https://apricuslabsai.com/about#aakash-chaudhari",
+      "name": "Aakash Chaudhari",
+      "jobTitle": "Chief Executive Officer (CEO)",
+      "url": "https://apricuslabsai.com/about#aakash-chaudhari",
+      "worksFor": { "@id": "https://apricuslabsai.com/#organization" }
     },
-    "publisher": {
-      "@id": "https://apricuslabsai.com/#organization"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "Network detection and response"
-      }
+    "publisher": { "@id": "https://apricuslabsai.com/#organization" },
+    "about": [ { "@type": "Thing", "name": "Network detection and response" } ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How network detection and response (NDR) works",
+    "description": "The four steps NDR follows to find attackers inside a network.",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Collect", "text": "NDR takes a copy of network traffic from switches, data centres, branches and cloud links. It does not slow the network down.", "url": "https://apricuslabsai.com/resources/what-is-ndr#how-it-works" },
+      { "@type": "HowToStep", "position": 2, "name": "Learn", "text": "Using AI and machine learning, it builds a baseline of normal behaviour for every server, user and device: who talks to whom, when, and how much.", "url": "https://apricuslabsai.com/resources/what-is-ndr#how-it-works" },
+      { "@type": "HowToStep", "position": 3, "name": "Detect", "text": "It flags anything that breaks the pattern: a server talking to a new country, a sudden spike in outbound data, a user logging in at 3 am, or one machine scanning many others.", "url": "https://apricuslabsai.com/resources/what-is-ndr#how-it-works" },
+      { "@type": "HowToStep", "position": 4, "name": "Respond", "text": "It gives the team the full story of the incident and lets them block, isolate or escalate, manually or automatically.", "url": "https://apricuslabsai.com/resources/what-is-ndr#how-it-works" }
     ]
   }
   </script>
@@ -132,38 +145,14 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Is NDR the same as an intrusion detection system (IDS)?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. A traditional IDS matches traffic against signatures of known attacks. NDR usually includes signature detection but adds behavioural analytics, richer metadata, traffic history for investigation and integrations for response. It is designed to find unknown and low-and-slow activity that signatures miss."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can NDR detect threats in encrypted traffic?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, to a useful degree. Without decrypting traffic, NDR analyses TLS handshake metadata, client fingerprints, and the size and timing of connections to identify patterns such as C2 beaconing. Inspecting the encrypted payload itself requires decryption elsewhere in the network."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does NDR replace EDR or a SIEM?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. NDR sees network traffic, EDR sees activity inside managed hosts, and a SIEM correlates logs from across the environment. Each covers blind spots of the others, which is why most security operations teams use them together."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I need to install agents to use NDR?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. NDR works from a copy of network traffic, delivered by SPAN ports, network TAPs or cloud traffic mirroring. That is why it can monitor devices that cannot run an agent, such as IoT, OT and legacy systems."
-        }
-      }
+      { "@type": "Question", "name": "What is NDR in cybersecurity?", "acceptedAnswer": { "@type": "Answer", "text": "NDR stands for Network Detection and Response. It monitors traffic inside a network, uses AI to spot unusual behaviour and helps teams respond to threats quickly." } },
+      { "@type": "Question", "name": "Is NDR better than a firewall?", "acceptedAnswer": { "@type": "Answer", "text": "It does a different job. A firewall blocks unwanted traffic at the edge; NDR finds threats that are already inside. Most organisations need both." } },
+      { "@type": "Question", "name": "What is the difference between NDR and EDR?", "acceptedAnswer": { "@type": "Answer", "text": "EDR protects individual devices through an installed agent. NDR watches the network, so it also covers devices where no agent can run." } },
+      { "@type": "Question", "name": "Is NDR the same as an intrusion detection system (IDS)?", "acceptedAnswer": { "@type": "Answer", "text": "No. A traditional IDS matches traffic against signatures of known attacks. NDR usually includes signature detection but adds behavioural analytics, richer metadata, traffic history for investigation and integrations for response. It is designed to find unknown and low-and-slow activity that signatures miss." } },
+      { "@type": "Question", "name": "Can NDR detect ransomware?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. NDR can spot ransomware's early signs, such as scanning and unusual file traffic, before files are encrypted." } },
+      { "@type": "Question", "name": "Can NDR detect threats in encrypted traffic?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, to a useful degree. Without decrypting traffic, NDR analyses TLS handshake metadata, client fingerprints, and the size and timing of connections to identify patterns such as malware beaconing. Inspecting the encrypted payload itself requires decryption elsewhere in the network." } },
+      { "@type": "Question", "name": "Do I need to install agents to use NDR?", "acceptedAnswer": { "@type": "Answer", "text": "No. NDR works from a copy of network traffic, delivered by SPAN ports, network TAPs or cloud traffic mirroring. That is why it can monitor devices that cannot run an agent, such as IoT, OT and legacy systems." } },
+      { "@type": "Question", "name": "Can small banks and government offices afford NDR?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Modern NDR can be sized to the network, and Made in India options cost less to run and support." } }
     ]
   }
   </script>
@@ -238,10 +227,10 @@
       <div class="container solution-hero-layout">
         <div>
           <p class="eyebrow">Explainer · Network security</p>
-          <h1>What is NDR? Network detection and response explained</h1>
-          <p class="solution-hero-copy">Attackers can evade an endpoint agent or delete a log, but they still have to move across the network. Network detection and response (NDR) watches that movement. This guide explains what NDR is, how it works, what it detects and how to evaluate it.</p>
-          <p class="article-meta"><span>By Apricus Labs</span><span>Published <time datetime="2026-12-09">9 December 2026</time></span><span>7 min read</span></p>
-          <p class="page-summary"><strong>Network detection and response (NDR)</strong> is a category of security tools that continuously analyses network traffic (packets and flow metadata) to detect suspicious behaviour, support investigation and trigger response. It sees every device that communicates on a monitored segment, including systems that cannot run an endpoint agent, and is most effective against lateral movement, command-and-control and data exfiltration.</p>
+          <h1>What Is Network Detection and Response (NDR)? A Simple Guide for Indian Banks, Government and Enterprises</h1>
+          <p class="solution-hero-copy"><strong>Your firewall tells you who knocked on the door. It does not tell you who is already walking around inside.</strong></p>
+          <p class="article-meta"><span>By <a href="/about#aakash-chaudhari">Aakash Chaudhari</a>, CEO, Apricus Labs</span><span>Updated <time datetime="2026-12-22">22 December 2026</time></span><span>9 min read</span></p>
+          <p class="page-summary"><strong>Network Detection and Response (NDR)</strong> is a cybersecurity tool that watches all traffic moving inside your network, learns what normal behaviour looks like, and alerts you the moment something unusual happens. It then helps your team respond fast, for example by isolating an infected system. In short, NDR finds attackers who have already got past your firewall and antivirus.</p>
         </div>
       </div>
     </section>
@@ -252,82 +241,114 @@
           <aside class="key-takeaways" aria-labelledby="takeaways-title">
             <p class="key-takeaways-title" id="takeaways-title">Key takeaways</p>
             <ul>
-              <li>NDR analyses copies of network traffic (packet data and flow metadata) to detect threats that have slipped past preventive controls, then supports investigation and response.</li>
-              <li>Because it needs no agent, NDR sees devices that endpoint tools miss: IoT and OT equipment, legacy servers, printers, cameras and unmanaged laptops.</li>
-              <li>NDR is strongest at catching activity <em>between</em> systems: lateral movement, command-and-control (C2) traffic and data exfiltration.</li>
-              <li>NDR complements EDR and SIEM rather than replacing them; together they give a SOC network, endpoint and log visibility.</li>
+              <li>NDR watches a copy of the traffic inside your network, learns what normal looks like, and flags attackers who have already got past the firewall.</li>
+              <li>Because it needs no agent, NDR sees devices that endpoint tools miss: ATMs, CCTV, routers, IoT and OT equipment, and legacy servers.</li>
+              <li>NDR is strongest at catching activity <em>between</em> systems: lateral movement, malware calling home and data theft.</li>
+              <li>NDR works alongside firewalls, EDR and SIEM rather than replacing them; together they cover each other’s blind spots.</li>
             </ul>
           </aside>
 
           <nav class="toc" aria-labelledby="toc-title">
             <p class="toc-title" id="toc-title">On this page</p>
             <ol>
-              <li><a href="#definition">What NDR is</a></li>
-              <li><a href="#how-it-works">How NDR works</a></li>
-              <li><a href="#use-cases">What NDR detects</a></li>
-              <li><a href="#where-it-fits">Where NDR fits alongside EDR and SIEM</a></li>
+              <li><a href="#why-now">Why does NDR matter now?</a></li>
+              <li><a href="#how-it-works">How does NDR work? 4 simple steps</a></li>
+              <li><a href="#closer-look">A closer look at the technology</a></li>
+              <li><a href="#comparison">NDR vs EDR vs SIEM vs firewall</a></li>
+              <li><a href="#use-cases">What can NDR catch?</a></li>
+              <li><a href="#who-needs-ndr">Who needs NDR?</a></li>
+              <li><a href="#buyer-checklist">How to choose an NDR solution in India</a></li>
               <li><a href="#deployment">Deployment considerations</a></li>
-              <li><a href="#buyer-checklist">NDR buyer checklist</a></li>
-              <li><a href="#how-apricus-helps">How Apricus Labs helps</a></li>
+              <li><a href="#how-apricus-helps">How Apricus NDR helps</a></li>
               <li><a href="#faq">Frequently asked questions</a></li>
             </ol>
           </nav>
 
-          <section aria-labelledby="definition">
-            <h2 id="definition">What NDR is</h2>
-            <p>Network detection and response (NDR) is a security technology that monitors network traffic continuously, builds a picture of normal behaviour, and raises alerts when it observes activity that indicates an attack. Unlike a firewall or intrusion prevention system, which sit in the traffic path to block known-bad connections, most NDR deployments are passive: they analyse a copy of the traffic and focus on detecting and investigating threats that are already inside the network.</p>
-            <p>The category was previously known as network traffic analysis (NTA). The change of name reflects the addition of the "response" half: modern NDR tools do not only alert, they help analysts investigate with traffic history and, in many products, packet capture, and they can trigger containment through firewalls, network access control, EDR or a SOAR platform.</p>
+          <section aria-labelledby="why-now">
+            <h2 id="why-now">Why does NDR matter now?</h2>
+            <p>Modern attacks rarely smash through the front door. They log in. Attackers use stolen passwords, trusted payment systems or a single infected laptop, and then move quietly from system to system. This is called lateral movement, and it can go on for days.</p>
+            <p>The recent ₹92.54 crore cyber fraud at Bank of Maharashtra is a clear example: money left through more than a thousand transfers over four days. (<a href="/blog/bank-of-maharashtra-cyber-fraud-92-crore">Read our breakdown of the Bank of Maharashtra cyberattack</a>.) Attacks like this leave a trail on the network. NDR is built to read that trail while the attack is still running.</p>
+            <p>Three more reasons NDR has become essential in India:</p>
+            <ul>
+              <li><strong>Many devices cannot run security software.</strong> ATMs, CCTV, routers, medical machines, factory controllers and IoT sensors have no antivirus. The network is the only place you can watch them.</li>
+              <li><strong>Most traffic is encrypted.</strong> Good NDR spots threats from traffic patterns and metadata without needing to read the content.</li>
+              <li><strong>Reporting rules are strict.</strong> <a href="/resources/cert-in-directions-explained">CERT-In expects cyber incidents to be reported within 6 hours</a>. You cannot report what you cannot see.</li>
+            </ul>
           </section>
 
           <section aria-labelledby="how-it-works">
-            <h2 id="how-it-works">How NDR works</h2>
-            <p>Most NDR products follow the same broad pipeline, although the depth of each stage varies by vendor.</p>
-            <h3>1. Traffic capture</h3>
+            <h2 id="how-it-works">How does NDR work? 4 simple steps</h2>
+            <ol>
+              <li><strong>Collect.</strong> NDR takes a copy of network traffic from switches, data centres, branches and cloud links. It does not slow the network down.</li>
+              <li><strong>Learn.</strong> Using AI and machine learning, it builds a baseline of normal behaviour for every server, user and device: who talks to whom, when, and how much.</li>
+              <li><strong>Detect.</strong> It flags anything that breaks the pattern: a server talking to a new country, a sudden spike in outbound data, a user logging in at 3 am, or one machine scanning many others.</li>
+              <li><strong>Respond.</strong> It gives the team the full story of the incident and lets them block, isolate or escalate, manually or automatically.</li>
+            </ol>
+          </section>
+
+          <section aria-labelledby="closer-look">
+            <h2 id="closer-look">A closer look at the technology</h2>
+            <p>For security and network teams, here is what happens inside each of those steps. The depth of each stage varies by vendor.</p>
+            <h3>Traffic capture: SPAN and TAP</h3>
             <p>Sensors receive a copy of network traffic, usually from a switch <strong>SPAN</strong> (port mirroring) session or from a network <strong>TAP</strong>, a device that copies traffic passively on a link. SPAN is easy to configure on existing switches but can drop packets when the switch is under load; TAPs give a more complete copy at the cost of extra hardware. In virtual and cloud environments, sensors use virtual switch mirroring or cloud traffic-mirroring and flow-log services.</p>
-            <h3>2. Flow metadata and protocol analysis</h3>
+            <h3>Flow metadata and protocol analysis</h3>
             <p>From the raw packets, the sensor extracts metadata: who talked to whom, when, for how long, over which ports and protocols, and how much data moved, similar to NetFlow or IPFIX records, but usually richer. Protocol parsers add context such as DNS queries and responses, HTTP hosts and user agents, SMB file operations, Kerberos and NTLM authentication events, and RDP or SSH sessions.</p>
-            <h3>3. Deep packet inspection, including encrypted traffic</h3>
+            <h3>Encrypted traffic</h3>
             <p>Where traffic is unencrypted, deep packet inspection (DPI) can examine payloads for malicious content and protocol misuse. Most traffic today is encrypted with TLS, and NDR does not need to decrypt it to be useful: it analyses handshake metadata (such as the server name indication and, where visible, certificate details), client fingerprints such as JA3 or JA4, and patterns in packet size and timing. Full payload inspection of encrypted sessions requires decryption elsewhere in the network.</p>
-            <h3>4. Behavioural baselining with machine learning</h3>
+            <h3>Behavioural baselining with machine learning</h3>
             <p>Signatures catch known threats; behaviour catches the rest. NDR tools use statistical models and machine learning to learn what is normal for each host, user, subnet and protocol (typical peers, volumes, times of day and services) and flag meaningful deviations, such as a workstation suddenly authenticating to dozens of servers or a database server sending large volumes of data to an unfamiliar external address.</p>
-            <h3>5. Detections mapped to MITRE ATT&amp;CK</h3>
+            <h3>Detections mapped to MITRE ATT&amp;CK</h3>
             <p>Good NDR tools explain their detections. Mapping each alert to the <strong>MITRE ATT&amp;CK</strong> framework, the publicly available knowledge base of adversary tactics and techniques, tells analysts which stage of an attack they are looking at (for example discovery, lateral movement or exfiltration) and makes it easier to correlate network alerts with endpoint and log alerts.</p>
-            <h3>6. Investigation and response</h3>
-            <p>Analysts pivot from an alert to the surrounding traffic history, related hosts and, where stored, the packets themselves. Response actions range from manual (an analyst blocks an address) to automated (a playbook asks the firewall to block a C2 destination or asks EDR to isolate a host).</p>
+            <h3>Investigation and response</h3>
+            <p>Analysts pivot from an alert to the surrounding traffic history, related hosts and, where stored, the packets themselves. Response actions range from manual (an analyst blocks an address) to automated (a playbook asks the firewall to block a command-and-control destination or asks EDR to isolate a host).</p>
+          </section>
+
+          <section aria-labelledby="comparison">
+            <h2 id="comparison">NDR vs EDR vs SIEM vs firewall: what is the difference?</h2>
+            <div class="table-wrap" role="region" aria-labelledby="ndr-compare-caption" tabindex="0">
+            <table class="data-table">
+            <caption id="ndr-compare-caption">What each security tool watches, and what it misses</caption>
+            <thead><tr><th scope="col">Tool</th><th scope="col">What it watches</th><th scope="col">What it misses</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Firewall</th><td>Traffic at the edge of the network</td><td>Attackers already inside</td></tr>
+            <tr><th scope="row">EDR (Endpoint Detection and Response)</th><td>Laptops and servers with an agent installed</td><td>Devices that cannot run an agent</td></tr>
+            <tr><th scope="row">SIEM</th><td>Logs collected from many tools</td><td>Anything not logged; often slow to act</td></tr>
+            <tr><th scope="row">NDR</th><td>All traffic inside the network, every device</td><td>What happens only on a single device</td></tr>
+            </tbody>
+            </table>
+            </div>
+            <p>These tools work best together. NDR fills the biggest blind spot: the traffic between your own systems. Our guide <a href="/resources/ndr-vs-edr-vs-siem">NDR vs EDR vs SIEM</a> compares them in more detail, including the role of SOAR.</p>
           </section>
 
           <section aria-labelledby="use-cases">
-            <h2 id="use-cases">What NDR detects</h2>
-            <p>NDR is most valuable against the stages of an attack that depend on network communication:</p>
+            <h2 id="use-cases">What can NDR catch?</h2>
             <ul>
-            <li><strong>Lateral movement.</strong> An attacker moving from a compromised machine to others: remote service creation over SMB, unusual RDP or SSH sessions, pass-the-hash and other credential-abuse patterns visible in authentication traffic.</li>
-            <li><strong>Command-and-control (C2).</strong> Malware "beaconing" to an external server at regular intervals, DNS tunnelling, traffic to newly registered or low-reputation domains, and unusual TLS fingerprints.</li>
-            <li><strong>Data exfiltration.</strong> Large or unusual outbound transfers, data moving to cloud storage or file-sharing services the organisation does not use, or data hidden inside protocols such as DNS.</li>
-            <li><strong>Ransomware staging.</strong> The activity that typically precedes encryption: internal network scanning, mass access to file shares, use of remote administration tools and bulk data staging before theft.</li>
-            <li><strong>Unmanaged and unknown devices.</strong> New or rogue devices appearing on the network, and risky behaviour from IoT and operational technology (OT) systems that cannot host an agent.</li>
+              <li><strong>Hackers moving from one system to another (lateral movement):</strong> remote service creation over SMB, unusual RDP or SSH sessions, and pass-the-hash and other credential-abuse patterns in authentication traffic.</li>
+              <li><strong>Ransomware spreading before it encrypts files:</strong> internal network scanning, mass access to file shares, remote administration tools and bulk data staging.</li>
+              <li><strong>Data theft and unusual large transfers:</strong> large outbound transfers, data moving to cloud storage the organisation does not use, or data hidden inside protocols such as DNS.</li>
+              <li><strong>Compromised accounts and stolen passwords in use:</strong> logins from unusual places or at unusual times, and one account suddenly reaching many systems.</li>
+              <li><strong>Malware calling home to attacker servers:</strong> regular “beaconing” to an external server, DNS tunnelling, and traffic to newly registered or low-reputation domains.</li>
+              <li><strong>Insider misuse by staff or vendors:</strong> access to systems or data outside a person’s normal work.</li>
+              <li><strong>Unknown and unmanaged devices:</strong> new or rogue devices appearing on the network, and risky behaviour from IoT and OT systems.</li>
             </ul>
           </section>
 
-          <section aria-labelledby="where-it-fits">
-            <h2 id="where-it-fits">Where NDR fits alongside EDR and SIEM</h2>
-            <p>NDR is one of three complementary sources of detection in a security operations centre. Endpoint detection and response (EDR) sees what happens <em>inside</em> a managed host; a SIEM collects and correlates logs from across the estate; NDR sees the traffic <em>between</em> systems, including systems that have no agent and produce no useful logs. Our guide <a href="/resources/ndr-vs-edr-vs-siem">NDR vs EDR vs SIEM</a> compares the three in detail.</p>
-          </section>
-
-          <section aria-labelledby="deployment">
-            <h2 id="deployment">Deployment considerations</h2>
-            <ul>
-            <li><strong>Sensor placement.</strong> Decide which traffic matters most. Internet-facing (north–south) traffic reveals C2 and exfiltration; internal (east–west) traffic between server segments, user networks and data centres reveals lateral movement.</li>
-            <li><strong>SPAN or TAP.</strong> Check switch capacity for mirroring sessions and whether packet loss on SPAN is acceptable for each link.</li>
-            <li><strong>Sizing.</strong> Size sensors for peak throughput, not average, and plan for growth. Ask how licensing behaves when traffic spikes during an incident.</li>
-            <li><strong>Retention.</strong> Metadata is compact and can be kept for months; full packet capture is storage-intensive and is usually kept for days. Align retention with your investigation and regulatory needs.</li>
-            <li><strong>Data residency.</strong> Network metadata can contain personal and sensitive information. Confirm where it is processed and stored: on-premises or in which cloud region.</li>
-            <li><strong>Integrations.</strong> Plan how detections reach your SIEM, ticketing system and response tools.</li>
-            </ul>
+          <section aria-labelledby="who-needs-ndr">
+            <h2 id="who-needs-ndr">Who needs NDR?</h2>
+            <p>Any organisation where downtime or data loss is expensive. In India that means banks and cooperative banks, government departments and PSUs, police and public safety networks, hospitals, telecom operators, and manufacturing plants that run on connected machines.</p>
           </section>
 
           <section aria-labelledby="buyer-checklist">
-            <h2 id="buyer-checklist">NDR buyer checklist</h2>
-            <p>Use these questions to compare NDR products in a proof of concept.</p>
+            <h2 id="buyer-checklist">How to choose an NDR solution in India: a checklist</h2>
+            <ul>
+              <li>Does it detect threats in <strong>encrypted traffic</strong>?</li>
+              <li>Can it run <strong>on-premise, with data kept in India</strong>?</li>
+              <li>Does it use <strong>AI to reduce false alerts</strong>, not add more?</li>
+              <li>Can it <strong>respond</strong>, not only detect?</li>
+              <li>Does it <strong>work with your SIEM, EDR and IT monitoring</strong> tools?</li>
+              <li>Is it <strong>sized and priced for Indian networks</strong> and supported locally?</li>
+            </ul>
+            <h3>Questions to ask vendors in a proof of concept</h3>
             <div class="table-wrap" role="region" aria-labelledby="ndr-checklist-caption" tabindex="0">
             <table class="data-table">
             <caption id="ndr-checklist-caption">Questions to ask NDR vendors</caption>
@@ -345,12 +366,25 @@
             </div>
           </section>
 
+          <section aria-labelledby="deployment">
+            <h2 id="deployment">Deployment considerations</h2>
+            <ul>
+            <li><strong>Sensor placement.</strong> Decide which traffic matters most. Internet-facing (north–south) traffic reveals command-and-control and exfiltration; internal (east–west) traffic between server segments, user networks and data centres reveals lateral movement.</li>
+            <li><strong>SPAN or TAP.</strong> Check switch capacity for mirroring sessions and whether packet loss on SPAN is acceptable for each link.</li>
+            <li><strong>Sizing.</strong> Size sensors for peak throughput, not average, and plan for growth. Ask how licensing behaves when traffic spikes during an incident.</li>
+            <li><strong>Retention.</strong> Metadata is compact and can be kept for months; full packet capture is storage-intensive and is usually kept for days. Align retention with your investigation and regulatory needs.</li>
+            <li><strong>Data residency.</strong> Network metadata can contain personal and sensitive information. Confirm where it is processed and stored: on-premises or in which cloud region.</li>
+            <li><strong>Integrations.</strong> Plan how detections reach your SIEM, ticketing system and response tools.</li>
+            </ul>
+          </section>
+
           <section class="vendor-section" aria-labelledby="how-apricus-helps">
             <p class="vendor-label">From Apricus Labs</p>
-            <h2 id="how-apricus-helps">How Apricus Labs helps</h2>
-            <p><a href="/ndr">Apricus NDR (Network Detection and Response)</a> uses lightweight, software-based sensors deployed passively and out-of-band from a SPAN port, so it does not sit in the traffic path. It applies AI-driven behavioural analytics, maps detections to MITRE ATT&amp;CK, supports both filter-based and natural-language threat hunting, and offers live packet capture for forensic investigation.</p>
+            <h2 id="how-apricus-helps">How Apricus NDR helps</h2>
+            <p><a href="/ndr">Apricus NDR</a> is a Made in India network detection and response platform built for Indian banks, government and enterprises. It learns your network’s normal behaviour, flags threats in real time, and lets your team isolate a risky system in one click. It works with <a href="/ems">Apricus EMS</a> for one view of your whole IT estate and <a href="/sd-wan">Apricus SD-WAN</a> for secure, segmented branch links. Your data stays in India.</p>
+            <p>Under the hood, it uses lightweight, software-based sensors deployed passively and out-of-band from a SPAN port, so it does not sit in the traffic path. It maps detections to MITRE ATT&amp;CK, supports both filter-based and natural-language threat hunting, and offers live packet capture for forensic investigation.</p>
             <div class="btn-row">
-            <a class="btn btn-primary" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-track="click_demo">Request an NDR demo</a>
+            <a class="btn btn-primary" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-track="click_demo">Book a free NDR demo</a>
             <a class="btn btn-secondary" href="/ndr">Explore Apricus NDR</a>
             </div>
           </section>
@@ -359,27 +393,51 @@
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
               <details class="faq-item">
+                <summary>What is NDR in cybersecurity?</summary>
+                <div class="faq-answer">
+                  <p>NDR stands for Network Detection and Response. It monitors traffic inside a network, uses AI to spot unusual behaviour and helps teams respond to threats quickly.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>Is NDR better than a firewall?</summary>
+                <div class="faq-answer">
+                  <p>It does a different job. A firewall blocks unwanted traffic at the edge; NDR finds threats that are already inside. Most organisations need both.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>What is the difference between NDR and EDR?</summary>
+                <div class="faq-answer">
+                  <p>EDR protects individual devices through an installed agent. NDR watches the network, so it also covers devices where no agent can run.</p>
+                </div>
+              </details>
+              <details class="faq-item">
                 <summary>Is NDR the same as an intrusion detection system (IDS)?</summary>
                 <div class="faq-answer">
                   <p>No. A traditional IDS matches traffic against signatures of known attacks. NDR usually includes signature detection but adds behavioural analytics, richer metadata, traffic history for investigation and integrations for response. It is designed to find unknown and low-and-slow activity that signatures miss.</p>
                 </div>
               </details>
               <details class="faq-item">
-                <summary>Can NDR detect threats in encrypted traffic?</summary>
+                <summary>Can NDR detect ransomware?</summary>
                 <div class="faq-answer">
-                  <p>Yes, to a useful degree. Without decrypting traffic, NDR analyses TLS handshake metadata, client fingerprints, and the size and timing of connections to identify patterns such as C2 beaconing. Inspecting the encrypted payload itself requires decryption elsewhere in the network.</p>
+                  <p>Yes. NDR can spot ransomware’s early signs, such as scanning and unusual file traffic, before files are encrypted.</p>
                 </div>
               </details>
               <details class="faq-item">
-                <summary>Does NDR replace EDR or a SIEM?</summary>
+                <summary>Can NDR detect threats in encrypted traffic?</summary>
                 <div class="faq-answer">
-                  <p>No. NDR sees network traffic, EDR sees activity inside managed hosts, and a SIEM correlates logs from across the environment. Each covers blind spots of the others, which is why most security operations teams use them together.</p>
+                  <p>Yes, to a useful degree. Without decrypting traffic, NDR analyses TLS handshake metadata, client fingerprints, and the size and timing of connections to identify patterns such as malware beaconing. Inspecting the encrypted payload itself requires decryption elsewhere in the network.</p>
                 </div>
               </details>
               <details class="faq-item">
                 <summary>Do I need to install agents to use NDR?</summary>
                 <div class="faq-answer">
                   <p>No. NDR works from a copy of network traffic, delivered by SPAN ports, network TAPs or cloud traffic mirroring. That is why it can monitor devices that cannot run an agent, such as IoT, OT and legacy systems.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>Can small banks and government offices afford NDR?</summary>
+                <div class="faq-answer">
+                  <p>Yes. Modern NDR can be sized to the network, and Made in India options cost less to run and support.</p>
                 </div>
               </details>
             </div>
@@ -392,19 +450,19 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Keep reading</p>
-          <h2 class="section-title">Related guides</h2>
+          <h2 class="section-title">Related articles</h2>
         </div>
         <div class="related">
+          <a class="tile" href="/blog/bank-of-maharashtra-cyber-fraud-92-crore">
+            <span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18M12 3 3 8h18l-9-5Z"/></svg></span>
+            <h3>Bank of Maharashtra ₹92.54 crore cyber fraud</h3>
+            <p>What happened over four days and 1,113 transfers, why it was missed, and how banks can stop the next one.</p>
+            <span class="tile-more">Read the article</span>
+          </a>
           <a class="tile" href="/resources/ndr-vs-edr-vs-siem">
             <span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="m2 16 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span>
             <h3>NDR vs EDR vs SIEM</h3>
             <p>What each tool sees, where each is blind, and how network, endpoint and log telemetry work together in a SOC, with the role of SOAR.</p>
-            <span class="tile-more">Read the explainer</span>
-          </a>
-          <a class="tile" href="/resources/sd-wan-vs-mpls">
-            <span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg></span>
-            <h3>SD-WAN vs MPLS</h3>
-            <p>Cost model, provisioning, application-aware routing, SLAs and security compared, plus a practical hybrid migration approach.</p>
             <span class="tile-more">Read the explainer</span>
           </a>
           <a class="tile" href="/resources/cert-in-directions-explained">
@@ -426,10 +484,10 @@
 
     <section class="cta-band">
       <div class="container">
-        <h2>See network detection in your environment</h2>
-        <p>Walk through Apricus NDR with our engineers against your own network context. We reply within one business day.</p>
+        <h2>See what is moving inside your network today</h2>
+        <p>Book a free Apricus NDR demo and walk through it with our engineers against your own network context. We reply within one business day.</p>
         <div class="btn-row">
-          <a class="btn btn-primary btn-lg" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-track="click_demo">Request an NDR demo</a>
+          <a class="btn btn-primary btn-lg" href="/contact?interest=Apricus%20NDR%20demo#contact-form" data-track="click_demo">Book a free NDR demo</a>
           <a class="btn btn-secondary btn-lg" href="/contact?interest=Request%20a%20quote#contact-form" data-track="click_quote">Request a quote</a>
         </div>
       </div>

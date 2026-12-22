@@ -38,6 +38,7 @@ Contact: info@apricuslabs.in. Website: https://apricuslabsai.com
 
 ## Blog and guides
 - [Blog](https://apricuslabsai.com/blog)
+- [Bank of Maharashtra ₹92.54 crore cyber fraud: what happened and how banks can stop the next one](https://apricuslabsai.com/blog/bank-of-maharashtra-cyber-fraud-92-crore)
 - [Implementing AI in government and enterprise IT: a practical roadmap](https://apricuslabsai.com/blog/ai-implementation-roadmap)
 - [What is NDR?](https://apricuslabsai.com/resources/what-is-ndr)
 - [NDR vs EDR vs SIEM](https://apricuslabsai.com/resources/ndr-vs-edr-vs-siem)
