@@ -145,7 +145,7 @@ The page ends with a `.cta-band` section (h2 + p + `.btn-row`) before `</main>`.
 - Never add an "AI runs on-premise" claim. Re-check "up to 90% less alert noise" if the in-house AIOps replaces the licensed EMS. Automatic actions must stay switchable off (trust centre promise).
 
 ## Technical SEO and page speed (13 Dec 2026)
-- Every indexable page carries: title, meta description, canonical, robots `index, follow, max-image-preview:large, max-snippet:-1`, Open Graph (incl. `og:image:type`), Twitter title/description/image/alt, favicon.ico + mark.svg, apple-touch-icon, `site.webmanifest`, and JSON-LD. Copy the head of an existing page for new pages.
+- Every indexable page carries: title, meta description, canonical, robots `index, follow, max-image-preview:large, max-snippet:-1`, Open Graph (incl. `og:image:type`), Twitter title/description/image/alt, favicon.ico + icon-192.png, apple-touch-icon, `site.webmanifest`, and JSON-LD. Copy the head of an existing page for new pages.
 - Images for pages live in `/assets/logo/web/` (header/footer wordmarks, certificate stamps, icons) at about 2x their display size; the share image is `/assets/og/og-default.jpg`. The big PNGs in `/assets/logo/` are masters only: never link them from a page.
 - `build.js` ships only assets that a page, stylesheet, script or manifest points to, strips CSS comments, and takes each page's sitemap `lastmod` from git.
 - CSS and JS are cached for a year (`immutable`), so the `?v=` bump on every CSS/JS link after any style or script change is mandatory, not optional.
