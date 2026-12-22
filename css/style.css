@@ -3587,3 +3587,20 @@ main > section.section-light:nth-of-type(even) {
 @media print { .privacy-banner { display: none; } }
 .site-footer .footer-link-btn { color: rgba(255, 255, 255, 0.74); }
 .site-footer .footer-link-btn:hover, .site-footer .footer-link-btn:focus-visible { color: #FFFFFF; }
+
+/* ---------- Header: tagline under the logo ---------- */
+.brand { flex-direction: column; align-items: flex-start; gap: 3px; }
+.brand-tagline {
+  display: block;
+  padding-left: 41px; /* lines up with the "A" of the wordmark, past the emblem */
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.075em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #944600;
+}
+@media (max-width: 420px) {
+  .brand-tagline { padding-left: 35px; font-size: 0.5rem; letter-spacing: 0.06em; }
+}
