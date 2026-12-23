@@ -22,7 +22,7 @@ Contact: info@apricuslabs.in. Website: https://apricuslabsai.com
 - [Buying as a government organisation](https://apricuslabsai.com/government)
 
 ## Trust
-- [Trust centre & certifications](https://apricuslabsai.com/trust): ISO/IEC 27001:2022, ISO 9001:2015, Make in India and GeM certificates (PDFs), data residency, security practices and support.
+- [Trust centre & certifications](https://apricuslabsai.com/trust): ISO/IEC 27001:2022, ISO 9001:2015<!--MII-CERT-->, Make in India<!--/MII-CERT--> and GeM certificates (PDFs), data residency, security practices and support.
 - [Customers & case studies](https://apricuslabsai.com/customers)
 
 ## Case studies

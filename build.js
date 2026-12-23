@@ -14,6 +14,12 @@ const EXCLUDE_HTML = new Set([
   'public-ai.html',
 ]);
 
+// Make in India certificate: hidden until Apricus Labs has its own declaration.
+// Everything about it is wrapped in <!--MII-CERT--> ... <!--/MII-CERT--> in the pages.
+// To bring it back: add certificates/make-in-india-declaration.pdf, remove the
+// three make-in-india redirects in vercel.json, and set this to true.
+const SHOW_MAKE_IN_INDIA_CERT = false;
+
 // Folders copied as-is (assets, styles, scripts, documents, nested pages).
 const DIRS = ['css', 'js', 'assets', 'certificates', 'downloads', 'industries', 'resources', 'blog', 'use-cases', 'case-studies', '.well-known'];
 
@@ -40,6 +46,27 @@ for (const item of [...DIRS, ...FILES]) {
     });
   }
 }
+
+// ---- Make in India certificate: strip the marked content, or just the markers ----
+(function makeInIndiaCert() {
+  const pdf = path.join(dist, 'certificates', 'make-in-india-declaration.pdf');
+  if (SHOW_MAKE_IN_INDIA_CERT && !fs.existsSync(pdf)) throw new Error('Make in India certificate is on, but its PDF is missing.');
+  if (!SHOW_MAKE_IN_INDIA_CERT) fs.rmSync(pdf, { force: true });
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) { walk(full); continue; }
+      if (!/\.(html|txt)$/.test(e.name)) continue;
+      let text = fs.readFileSync(full, 'utf8');
+      if (!SHOW_MAKE_IN_INDIA_CERT) text = text.replace(/<!--MII-CERT-->[\s\S]*?<!--\/MII-CERT-->/g, '');
+      text = text.replace(/<!--\/?MII-CERT-->/g, '');
+      if (!SHOW_MAKE_IN_INDIA_CERT && /#make-in-india|stamp-make-in-india|make-in-india-declaration/.test(text)) {
+        throw new Error(`Unmarked Make in India certificate reference in ${path.relative(dist, full)}`);
+      }
+      fs.writeFileSync(full, text);
+    }
+  })(dist);
+})();
 
 // ---- Drop unreferenced files from dist/assets ----
 // High-resolution masters (seals, raw logos, unused photos) stay in the repo for

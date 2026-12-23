@@ -127,3 +127,6 @@
 .sector-usecase a { color: var(--leaf); text-underline-offset: 3px; }
 .sector-casecard { margin-top: 1.75rem; }
 .sector-case-kicker { margin-bottom: 0.5rem; font-size: 0.82rem; font-weight: 600; color: var(--leaf); }
+
+/* Two credentials (Make in India hidden): fill the row instead of leaving an empty column. */
+@media (min-width: 961px) { .credential-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); } }

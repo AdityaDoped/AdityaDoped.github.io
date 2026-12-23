@@ -12,8 +12,9 @@
       "destination": "https://apricuslabsai.com/:path",
       "permanent": true
     },
-    { "source": "/Make%20in%20india.pdf", "destination": "/certificates/make-in-india-declaration.pdf", "permanent": true },
-    { "source": "/Make in india.pdf", "destination": "/certificates/make-in-india-declaration.pdf", "permanent": true },
+    { "source": "/Make%20in%20india.pdf", "destination": "/trust#certifications", "permanent": false },
+    { "source": "/Make in india.pdf", "destination": "/trust#certifications", "permanent": false },
+    { "source": "/certificates/make-in-india-declaration.pdf", "destination": "/trust#certifications", "permanent": false },
     { "source": "/APRICUS%20LABS%20PRIVATE%20LIMITED%209001.pdf", "destination": "/certificates/apricus-labs-iso-9001-2015.pdf", "permanent": true },
     { "source": "/APRICUS LABS PRIVATE LIMITED 9001.pdf", "destination": "/certificates/apricus-labs-iso-9001-2015.pdf", "permanent": true },
     { "source": "/APRICUS%20LABS%20PRIVATE%20LIMITED%2027001%20final%20icv.pdf", "destination": "/certificates/apricus-labs-iso-27001-2022.pdf", "permanent": true },

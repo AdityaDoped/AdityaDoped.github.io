@@ -5,7 +5,7 @@ Supply the fact → replace the placeholder (search the code for `class="tbd`). 
 
 ## ⚠️ Decide before going live
 - [x] **ISO 9001:2015:** issued certificate IN/61427307/5791 (ICV Assessments, 24 Aug 2026 to 23 Aug 2029) is now in `certificates/apricus-labs-iso-9001-2015.pdf`.
-- [ ] **"Make in India" PDF is issued for Nesecure Telecom Pvt Ltd's NE-WAN product**, not Apricus Labs. Replace with Apricus Labs' own declaration, or remove the badge/link. (Shown on home, footer, about, certifications, government.)
+- [ ] **Make in India certificate is hidden** (the old PDF was issued to Nesecure Telecom, not Apricus Labs, and has been deleted). When Apricus Labs has its own declaration, follow the steps at `SHOW_MAKE_IN_INDIA_CERT` in `build.js`.
 - [ ] **NeSecure Telecom** — customer or partner? It is shown as a customer logo only.
 - [ ] **Written permission** for each of the 10 customer logos (BSNL, BESCOM, RailTel, Karnataka Police, Georgia Tech, Christ University, Govt. of Uttarakhand, NeSecure Telecom, ASM IBMR, Maharashtra Police). Higher-resolution / transparent logo files would also look much better (current files are ~150×75 px).
 - [ ] **Privacy Policy & Terms of Use** — review by legal counsel (DPDP Act 2023); then remove the review notice at the top of `/privacy` and `/terms`.

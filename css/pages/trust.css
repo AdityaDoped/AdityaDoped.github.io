@@ -103,3 +103,6 @@ ul.customer-grid { list-style: none; margin: 0; padding: 0; }
 .cert-help a { color: var(--leaf); text-underline-offset: 3px; }
 .cert-section .cert-title { font-size: clamp(1.45rem, 2.4vw, 1.9rem); }
 .cert-section { scroll-margin-top: 80px; }
+
+/* Three certificates (Make in India hidden): fill the row instead of leaving an empty column. */
+@media (min-width: 961px) { .cert-tiles:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
